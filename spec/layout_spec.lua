@@ -15,3 +15,13 @@ describe("Layout.splitHeights", function()
         assert.are.same({ 266, 134 }, { Layout.splitHeights(1000, 1000, 400) })
     end)
 end)
+
+describe("Layout.maxWindowHeight", function()
+    local Layout
+    setup(function() Layout = require("ondevicetranslate_layout") end)
+
+    it("lets a long translation fill nine tenths of the screen", function()
+        assert.are.equal(1483, Layout.maxWindowHeight(1648))
+        assert.are.equal(720, Layout.maxWindowHeight(800))
+    end)
+end)

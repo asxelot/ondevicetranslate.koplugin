@@ -103,7 +103,7 @@ function ResultWindow:init()
     local orig_h, orig_line = measure(self.source, orig_face)
     local gap = Size.padding.default
     local fixed = title_bar:getSize().h + button_table:getSize().h + 2 * Size.border.window + 4 * gap + Size.line.thin
-    local avail = math.floor(screen_h * 0.6) - fixed
+    local avail = Layout.maxWindowHeight(screen_h) - fixed
     local t, o = Layout.splitHeights(trans_h, orig_h, avail)
     -- whole lines only, at least one of each
     t = math.max(trans_line, math.floor(t / trans_line) * trans_line)

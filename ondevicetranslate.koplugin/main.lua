@@ -29,7 +29,7 @@ local Picker = require("ondevicetranslate_picker")
 local Popup = require("ondevicetranslate_popup")
 local Targets = require("ondevicetranslate_targets")
 
-local VERSION = "0.1.0"
+local VERSION = "0.1.1"
 local SOURCE_URL = "https://github.com/asxelot/ondevicetranslate.koplugin"
 local SETTINGS_KEY = "ondevicetranslate"
 local MiB = 1024 * 1024
