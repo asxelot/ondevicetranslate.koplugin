@@ -1,0 +1,272 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: ondevicetranslate.koplugin\n"
+"Language: ro\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Offline translation"
+msgstr "Traducere offline"
+
+msgid ""
+"Translates selected text on the device, without internet, using Mozilla's "
+"open translation models. Download a language pair once (about 20 MB) from "
+"Tools → Offline translation."
+msgstr ""
+"Traduce textul selectat pe dispozitiv, fără internet, folosind modelele de "
+"traducere deschise ale Mozilla. Descarcă o pereche de limbi o singură dată "
+"(circa 20 MB) din Unelte → Traducere offline."
+
+msgid "Translate offline"
+msgstr "Tradu offline"
+
+msgid ""
+"This device (%1) is not supported: no engine binary at\n"
+"%2"
+msgstr ""
+"Acest dispozitiv (%1) nu este suportat: nu există binarul motorului în\n"
+"%2"
+
+msgid "Move up"
+msgstr "Mută în sus"
+
+msgid "Move down"
+msgstr "Mută în jos"
+
+msgid "Remove"
+msgstr "Elimină"
+
+msgid "Add language…"
+msgstr "Adaugă o limbă…"
+
+msgid "Languages…"
+msgstr "Limbi…"
+
+msgid ""
+"Source and target language are the same.\n"
+"Change them with Languages… or in Tools → Offline translation."
+msgstr ""
+"Limba sursă și limba țintă sunt aceleași.\n"
+"Schimbă-le din Limbi… sau din Unelte → Traducere offline."
+
+msgid ""
+"The book's language is unknown.\n"
+"Choose it with Languages… or set a source language in Tools → Offline "
+"translation."
+msgstr ""
+"Limba cărții este necunoscută.\n"
+"Alege-o din Limbi… sau setează o limbă sursă în Unelte → Traducere offline."
+
+msgid "No offline model for %1 → %2."
+msgstr "Niciun model offline pentru %1 → %2."
+
+#. TRANSLATORS: %1 and %2 are language names, %3 a size such as "21 MB".
+msgid ""
+"%1 → %2 needs a download of about %3.\n"
+"\n"
+"Download now?"
+msgstr ""
+"%1 → %2 necesită o descărcare de aproximativ %3.\n"
+"\n"
+"Descărcați acum?"
+
+msgid "Download"
+msgstr "Descarcă"
+
+msgid ""
+"Free memory is low (%1 free, about %2 needed). KOReader could be closed by "
+"the system.\n"
+"\n"
+"Translate anyway?"
+msgstr ""
+"Memoria liberă este redusă (%1 liberă, necesar circa %2). Sistemul ar putea "
+"închide KOReader.\n"
+"\n"
+"Traduci oricum?"
+
+msgid "Translate"
+msgstr "Tradu"
+
+msgid "Offline translation took too long and was stopped."
+msgstr "Traducerea offline a durat prea mult și a fost oprită."
+
+msgid ""
+"Offline translation failed:\n"
+"%1"
+msgstr ""
+"Traducerea offline a eșuat:\n"
+"%1"
+
+msgid "Languages for this book"
+msgstr "Limbile acestei cărți"
+
+#. TRANSLATORS: Button in the per-book language dialog; %1 is a language name, e.g. "From: English".
+msgid "From: %1"
+msgstr "Din: %1"
+
+#. TRANSLATORS: Title of a language picker, and its first button: use the language from the book's metadata.
+msgid "Translate from"
+msgstr "Tradu din"
+
+msgid "Book language"
+msgstr "Limba cărții"
+
+msgid "To: %1"
+msgstr "În: %1"
+
+#. TRANSLATORS: "Default" button: use the target language set in the plugin menu.
+msgid "Translate to"
+msgstr "Tradu în"
+
+msgid "Default"
+msgstr "Implicit"
+
+msgid "Translate again"
+msgstr "Tradu din nou"
+
+msgid "No model for %1 in the model list."
+msgstr "Niciun model pentru %1 în lista de modele."
+
+msgid "Downloading %1 → %2 (%3)…"
+msgstr "Se descarcă %1 → %2 (%3)…"
+
+msgid "Download cancelled."
+msgstr "Descărcare anulată."
+
+msgid ""
+"Download failed:\n"
+"%1"
+msgstr ""
+"Descărcarea a eșuat:\n"
+"%1"
+
+msgid "Model installed."
+msgstr "Model instalat."
+
+msgid "Fetching the model list…"
+msgstr "Se preia lista de modele…"
+
+msgid "Model list updated: %1 language pairs."
+msgstr "Lista de modele a fost actualizată. Perechi de limbi: %1."
+
+msgid ""
+"Could not update the model list:\n"
+"%1"
+msgstr ""
+"Lista de modele nu a putut fi actualizată:\n"
+"%1"
+
+msgid "Delete the %1 model (%2)?"
+msgstr "Ștergi modelul %1 (%2)?"
+
+msgid "Delete"
+msgstr "Șterge"
+
+#. TRANSLATORS: Tag after a model in the download list: Mozilla has not marked this model as released.
+msgid "preview"
+msgstr "preliminar"
+
+#. TRANSLATORS: Download menu entry grouping models by source language, e.g. "From English".
+msgid "From %1"
+msgstr "Sursă: %1"
+
+msgid "No models installed yet."
+msgstr "Niciun model instalat încă."
+
+msgid "Offline translation is not supported on Android yet."
+msgstr "Traducerea offline nu este încă suportată pe Android."
+
+#. TRANSLATORS: %1 is a list of languages in order of priority, e.g. "Ukrainian, English".
+msgid "Translate to: %1"
+msgstr "Traducere în: %1"
+
+msgid ""
+"Each translation goes to the first language in this list that has a model "
+"for the book's language."
+msgstr ""
+"Fiecare traducere se face în prima limbă din această listă care are un model "
+"pentru limba cărții."
+
+msgid "Source language: %1"
+msgstr "Limbă sursă: %1"
+
+#. TRANSLATORS: Lower case; shown as the value in "Source language: %1".
+msgid "book language"
+msgstr "limba cărții"
+
+msgid "Used when the book does not say which language it is in."
+msgstr "Folosită când cartea nu indică în ce limbă este scrisă."
+
+msgid "Source language"
+msgstr "Limbă sursă"
+
+msgid "Download models"
+msgstr "Descarcă modele"
+
+msgid "Installed models"
+msgstr "Modele instalate"
+
+msgid "Install from a computer"
+msgstr "Instalează de pe un computer"
+
+msgid ""
+"Copy a model folder (for example en-uk) containing model.*.bin, vocab.*.spm "
+"and lex.*.bin into:\n"
+"\n"
+"%1\n"
+"\n"
+"Use tools/fetch-model.py from %2 to download one on a computer."
+msgstr ""
+"Copiază un dosar de model (de exemplu en-uk) care conține model.*.bin, "
+"vocab.*.spm și lex.*.bin în:\n"
+"\n"
+"%1\n"
+"\n"
+"Folosește tools/fetch-model.py din %2 pentru a descărca unul pe un computer."
+
+msgid "Refresh model list"
+msgstr "Reîmprospătează lista de modele"
+
+msgid "About"
+msgstr "Despre"
+
+msgid ""
+"Offline translation %1\n"
+"\n"
+"Translation runs on this device with Mozilla's Firefox Translations models "
+"and the slimt engine (GPL-2.0).\n"
+"\n"
+"Source code: %2"
+msgstr ""
+"Traducere offline %1\n"
+"\n"
+"Traducerea rulează pe acest dispozitiv cu modelele Firefox Translations de "
+"la Mozilla și motorul slimt (GPL-2.0).\n"
+"\n"
+"Cod sursă: %2"
+
+msgid "The translation engine stopped."
+msgstr "Motorul de traducere s-a oprit."
+
+msgid ""
+"Translating offline…\n"
+"\n"
+"Tap to cancel."
+msgstr ""
+"Se traduce offline…\n"
+"\n"
+"Atinge pentru a anula."
+
+msgid "Copy"
+msgstr "Copiază"
+
+msgid "Translation copied."
+msgstr "Traducere copiată."
+
+#. TRANSLATORS: Button that opens the same text in KOReader's Google translator, which needs the internet.
+msgid "Google (online)"
+msgstr "Google (online)"
+
+msgid "Close"
+msgstr "Închide"

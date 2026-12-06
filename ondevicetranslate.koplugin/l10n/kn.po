@@ -1,0 +1,271 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: ondevicetranslate.koplugin\n"
+"Language: kn\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Offline translation"
+msgstr "ಆಫ್‌ಲೈನ್ ಅನುವಾದ"
+
+msgid ""
+"Translates selected text on the device, without internet, using Mozilla's "
+"open translation models. Download a language pair once (about 20 MB) from "
+"Tools → Offline translation."
+msgstr ""
+"ಆಯ್ಕೆ ಮಾಡಿದ ಪಠ್ಯವನ್ನು ಇಂಟರ್ನೆಟ್ ಇಲ್ಲದೆ, Mozilla ನ ಮುಕ್ತ ಅನುವಾದ ಮಾದರಿಗಳನ್ನು ಬಳಸಿ "
+"ಸಾಧನದಲ್ಲೇ ಅನುವಾದಿಸುತ್ತದೆ. ಪರಿಕರಗಳು → ಆಫ್‌ಲೈನ್ ಅನುವಾದ ದಿಂದ ಒಂದು ಭಾಷಾ ಜೋಡಿಯನ್ನು ಒಮ್ಮೆ "
+"ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ (ಸುಮಾರು 20 MB)."
+
+msgid "Translate offline"
+msgstr "ಆಫ್‌ಲೈನ್‌ನಲ್ಲಿ ಅನುವಾದಿಸಿ"
+
+msgid ""
+"This device (%1) is not supported: no engine binary at\n"
+"%2"
+msgstr ""
+"ಈ ಸಾಧನ (%1) ಬೆಂಬಲಿತವಾಗಿಲ್ಲ: ಈ ಸ್ಥಳದಲ್ಲಿ ಎಂಜಿನ್ ಬೈನರಿ ಇಲ್ಲ:\n"
+"%2"
+
+msgid "Move up"
+msgstr "ಮೇಲೆ ಸರಿಸಿ"
+
+msgid "Move down"
+msgstr "ಕೆಳಗೆ ಸರಿಸಿ"
+
+msgid "Remove"
+msgstr "ತೆಗೆದುಹಾಕಿ"
+
+msgid "Add language…"
+msgstr "ಭಾಷೆ ಸೇರಿಸಿ…"
+
+msgid "Languages…"
+msgstr "ಭಾಷೆಗಳು…"
+
+msgid ""
+"Source and target language are the same.\n"
+"Change them with Languages… or in Tools → Offline translation."
+msgstr ""
+"ಮೂಲ ಮತ್ತು ಗುರಿ ಭಾಷೆ ಒಂದೇ ಆಗಿವೆ.\n"
+"ಭಾಷೆಗಳು… ಮೂಲಕ ಅಥವಾ ಪರಿಕರಗಳು → ಆಫ್‌ಲೈನ್ ಅನುವಾದ ದಲ್ಲಿ ಅವುಗಳನ್ನು ಬದಲಿಸಿ."
+
+msgid ""
+"The book's language is unknown.\n"
+"Choose it with Languages… or set a source language in Tools → Offline "
+"translation."
+msgstr ""
+"ಪುಸ್ತಕದ ಭಾಷೆ ತಿಳಿದಿಲ್ಲ.\n"
+"ಭಾಷೆಗಳು… ಮೂಲಕ ಆಯ್ಕೆಮಾಡಿ ಅಥವಾ ಪರಿಕರಗಳು → ಆಫ್‌ಲೈನ್ ಅನುವಾದ ದಲ್ಲಿ ಮೂಲ ಭಾಷೆಯನ್ನು "
+"ಹೊಂದಿಸಿ."
+
+msgid "No offline model for %1 → %2."
+msgstr "%1 → %2 ಗೆ ಆಫ್‌ಲೈನ್ ಮಾದರಿ ಇಲ್ಲ."
+
+#. TRANSLATORS: %1 and %2 are language names, %3 a size such as "21 MB".
+msgid ""
+"%1 → %2 needs a download of about %3.\n"
+"\n"
+"Download now?"
+msgstr ""
+"%1 → %2 ಗಾಗಿ ಸುಮಾರು %3 ಡೌನ್‌ಲೋಡ್ ಅಗತ್ಯವಿದೆ.\n"
+"\n"
+"ಈಗ ಡೌನ್‌ಲೋಡ್ ಮಾಡುವುದೇ?"
+
+msgid "Download"
+msgstr "ಡೌನ್‌ಲೋಡ್"
+
+msgid ""
+"Free memory is low (%1 free, about %2 needed). KOReader could be closed by "
+"the system.\n"
+"\n"
+"Translate anyway?"
+msgstr ""
+"ಖಾಲಿ ಮೆಮೊರಿ ಕಡಿಮೆ ಇದೆ (%1 ಖಾಲಿ, ಸುಮಾರು %2 ಬೇಕು). ಸಿಸ್ಟಮ್ KOReader ಅನ್ನು "
+"ಮುಚ್ಚಬಹುದು.\n"
+"\n"
+"ಆದರೂ ಅನುವಾದಿಸಬೇಕೇ?"
+
+msgid "Translate"
+msgstr "ಅನುವಾದಿಸಿ"
+
+msgid "Offline translation took too long and was stopped."
+msgstr "ಆಫ್‌ಲೈನ್ ಅನುವಾದಕ್ಕೆ ತುಂಬಾ ಸಮಯ ಹಿಡಿದಿದ್ದರಿಂದ ಅದನ್ನು ನಿಲ್ಲಿಸಲಾಯಿತು."
+
+msgid ""
+"Offline translation failed:\n"
+"%1"
+msgstr ""
+"ಆಫ್‌ಲೈನ್ ಅನುವಾದ ವಿಫಲವಾಗಿದೆ:\n"
+"%1"
+
+msgid "Languages for this book"
+msgstr "ಈ ಪುಸ್ತಕದ ಭಾಷೆಗಳು"
+
+#. TRANSLATORS: Button in the per-book language dialog; %1 is a language name, e.g. "From: English".
+msgid "From: %1"
+msgstr "ಮೂಲ: %1"
+
+#. TRANSLATORS: Title of a language picker, and its first button: use the language from the book's metadata.
+msgid "Translate from"
+msgstr "ಯಾವ ಭಾಷೆಯಿಂದ ಅನುವಾದ"
+
+msgid "Book language"
+msgstr "ಪುಸ್ತಕದ ಭಾಷೆ"
+
+msgid "To: %1"
+msgstr "ಗುರಿ: %1"
+
+#. TRANSLATORS: "Default" button: use the target language set in the plugin menu.
+msgid "Translate to"
+msgstr "ಯಾವ ಭಾಷೆಗೆ ಅನುವಾದ"
+
+msgid "Default"
+msgstr "ಡೀಫಾಲ್ಟ್"
+
+msgid "Translate again"
+msgstr "ಮತ್ತೆ ಅನುವಾದಿಸಿ"
+
+msgid "No model for %1 in the model list."
+msgstr "ಮಾದರಿ ಪಟ್ಟಿಯಲ್ಲಿ %1 ಗೆ ಮಾದರಿ ಇಲ್ಲ."
+
+msgid "Downloading %1 → %2 (%3)…"
+msgstr "%1 → %2 ಡೌನ್‌ಲೋಡ್ ಆಗುತ್ತಿದೆ (%3)…"
+
+msgid "Download cancelled."
+msgstr "ಡೌನ್‌ಲೋಡ್ ರದ್ದುಗೊಂಡಿದೆ."
+
+msgid ""
+"Download failed:\n"
+"%1"
+msgstr ""
+"ಡೌನ್‌ಲೋಡ್ ವಿಫಲವಾಗಿದೆ:\n"
+"%1"
+
+msgid "Model installed."
+msgstr "ಮಾದರಿಯನ್ನು ಸ್ಥಾಪಿಸಲಾಗಿದೆ."
+
+msgid "Fetching the model list…"
+msgstr "ಮಾದರಿ ಪಟ್ಟಿಯನ್ನು ಪಡೆಯಲಾಗುತ್ತಿದೆ…"
+
+msgid "Model list updated: %1 language pairs."
+msgstr "ಮಾದರಿ ಪಟ್ಟಿಯನ್ನು ನವೀಕರಿಸಲಾಗಿದೆ: %1 ಭಾಷಾ ಜೋಡಿಗಳು."
+
+msgid ""
+"Could not update the model list:\n"
+"%1"
+msgstr ""
+"ಮಾದರಿ ಪಟ್ಟಿಯನ್ನು ನವೀಕರಿಸಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ:\n"
+"%1"
+
+msgid "Delete the %1 model (%2)?"
+msgstr "%1 ಮಾದರಿಯನ್ನು (%2) ಅಳಿಸಬೇಕೇ?"
+
+msgid "Delete"
+msgstr "ಅಳಿಸಿ"
+
+#. TRANSLATORS: Tag after a model in the download list: Mozilla has not marked this model as released.
+msgid "preview"
+msgstr "ಪೂರ್ವವೀಕ್ಷಣೆ"
+
+#. TRANSLATORS: Download menu entry grouping models by source language, e.g. "From English".
+msgid "From %1"
+msgstr "%1 ನಿಂದ"
+
+msgid "No models installed yet."
+msgstr "ಇನ್ನೂ ಯಾವುದೇ ಮಾದರಿಗಳನ್ನು ಸ್ಥಾಪಿಸಿಲ್ಲ."
+
+msgid "Offline translation is not supported on Android yet."
+msgstr "Android ನಲ್ಲಿ ಆಫ್‌ಲೈನ್ ಅನುವಾದ ಇನ್ನೂ ಬೆಂಬಲಿತವಾಗಿಲ್ಲ."
+
+#. TRANSLATORS: %1 is a list of languages in order of priority, e.g. "Ukrainian, English".
+msgid "Translate to: %1"
+msgstr "ಗುರಿ ಭಾಷೆ: %1"
+
+msgid ""
+"Each translation goes to the first language in this list that has a model "
+"for the book's language."
+msgstr "ಪ್ರತಿ ಅನುವಾದವು ಪುಸ್ತಕದ ಭಾಷೆಗೆ ಮಾದರಿ ಇರುವ ಈ ಪಟ್ಟಿಯ ಮೊದಲ ಭಾಷೆಗೆ ಆಗುತ್ತದೆ."
+
+msgid "Source language: %1"
+msgstr "ಮೂಲ ಭಾಷೆ: %1"
+
+#. TRANSLATORS: Lower case; shown as the value in "Source language: %1".
+msgid "book language"
+msgstr "ಪುಸ್ತಕದ ಭಾಷೆ"
+
+msgid "Used when the book does not say which language it is in."
+msgstr "ಪುಸ್ತಕವು ತನ್ನ ಭಾಷೆಯನ್ನು ತಿಳಿಸದಿದ್ದಾಗ ಬಳಸಲಾಗುತ್ತದೆ."
+
+msgid "Source language"
+msgstr "ಮೂಲ ಭಾಷೆ"
+
+msgid "Download models"
+msgstr "ಮಾದರಿಗಳನ್ನು ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ"
+
+msgid "Installed models"
+msgstr "ಸ್ಥಾಪಿಸಲಾದ ಮಾದರಿಗಳು"
+
+msgid "Install from a computer"
+msgstr "ಕಂಪ್ಯೂಟರ್‌ನಿಂದ ಸ್ಥಾಪಿಸಿ"
+
+msgid ""
+"Copy a model folder (for example en-uk) containing model.*.bin, vocab.*.spm "
+"and lex.*.bin into:\n"
+"\n"
+"%1\n"
+"\n"
+"Use tools/fetch-model.py from %2 to download one on a computer."
+msgstr ""
+"model.*.bin, vocab.*.spm ಮತ್ತು lex.*.bin ಇರುವ ಮಾದರಿ ಫೋಲ್ಡರ್ ಅನ್ನು (ಉದಾಹರಣೆಗೆ en-"
+"uk) ಇಲ್ಲಿಗೆ ನಕಲಿಸಿ:\n"
+"\n"
+"%1\n"
+"\n"
+"ಕಂಪ್ಯೂಟರ್‌ನಲ್ಲಿ ಮಾದರಿಯನ್ನು ಡೌನ್‌ಲೋಡ್ ಮಾಡಲು %2 ನಲ್ಲಿರುವ tools/fetch-model.py ಬಳಸಿ."
+
+msgid "Refresh model list"
+msgstr "ಮಾದರಿ ಪಟ್ಟಿಯನ್ನು ರಿಫ್ರೆಶ್ ಮಾಡಿ"
+
+msgid "About"
+msgstr "ಕುರಿತು"
+
+msgid ""
+"Offline translation %1\n"
+"\n"
+"Translation runs on this device with Mozilla's Firefox Translations models "
+"and the slimt engine (GPL-2.0).\n"
+"\n"
+"Source code: %2"
+msgstr ""
+"ಆಫ್‌ಲೈನ್ ಅನುವಾದ %1\n"
+"\n"
+"Mozilla ನ Firefox Translations ಮಾದರಿಗಳು ಮತ್ತು slimt ಎಂಜಿನ್ (GPL-2.0) ಬಳಸಿ "
+"ಅನುವಾದವು ಈ ಸಾಧನದಲ್ಲೇ ನಡೆಯುತ್ತದೆ.\n"
+"\n"
+"ಮೂಲ ಕೋಡ್: %2"
+
+msgid "The translation engine stopped."
+msgstr "ಅನುವಾದ ಎಂಜಿನ್ ನಿಂತುಹೋಯಿತು."
+
+msgid ""
+"Translating offline…\n"
+"\n"
+"Tap to cancel."
+msgstr ""
+"ಆಫ್‌ಲೈನ್‌ನಲ್ಲಿ ಅನುವಾದಿಸಲಾಗುತ್ತಿದೆ…\n"
+"\n"
+"ರದ್ದುಗೊಳಿಸಲು ಟ್ಯಾಪ್ ಮಾಡಿ."
+
+msgid "Copy"
+msgstr "ನಕಲಿಸಿ"
+
+msgid "Translation copied."
+msgstr "ಅನುವಾದವನ್ನು ನಕಲಿಸಲಾಗಿದೆ."
+
+#. TRANSLATORS: Button that opens the same text in KOReader's Google translator, which needs the internet.
+msgid "Google (online)"
+msgstr "Google (ಆನ್‌ಲೈನ್)"
+
+msgid "Close"
+msgstr "ಮುಚ್ಚಿ"

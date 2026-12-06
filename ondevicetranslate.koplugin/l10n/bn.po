@@ -1,0 +1,269 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: ondevicetranslate.koplugin\n"
+"Language: bn\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Offline translation"
+msgstr "অফলাইন অনুবাদ"
+
+msgid ""
+"Translates selected text on the device, without internet, using Mozilla's "
+"open translation models. Download a language pair once (about 20 MB) from "
+"Tools → Offline translation."
+msgstr ""
+"ইন্টারনেট ছাড়াই, Mozilla-র উন্মুক্ত অনুবাদ মডেল দিয়ে ডিভাইসেই নির্বাচিত লেখা অনুবাদ "
+"করে। সরঞ্জাম → অফলাইন অনুবাদ থেকে একটি ভাষাজোড়া একবার নামিয়ে নিন (প্রায় 20 MB)।"
+
+msgid "Translate offline"
+msgstr "অফলাইনে অনুবাদ করুন"
+
+msgid ""
+"This device (%1) is not supported: no engine binary at\n"
+"%2"
+msgstr ""
+"এই ডিভাইসটি (%1) সমর্থিত নয়: এই স্থানে কোনো ইঞ্জিন বাইনারি নেই:\n"
+"%2"
+
+msgid "Move up"
+msgstr "উপরে সরান"
+
+msgid "Move down"
+msgstr "নিচে সরান"
+
+msgid "Remove"
+msgstr "সরান"
+
+msgid "Add language…"
+msgstr "ভাষা যোগ করুন…"
+
+msgid "Languages…"
+msgstr "ভাষা…"
+
+msgid ""
+"Source and target language are the same.\n"
+"Change them with Languages… or in Tools → Offline translation."
+msgstr ""
+"উৎস ও লক্ষ্য ভাষা একই।\n"
+"ভাষা… থেকে অথবা সরঞ্জাম → অফলাইন অনুবাদ-এ গিয়ে বদলান।"
+
+msgid ""
+"The book's language is unknown.\n"
+"Choose it with Languages… or set a source language in Tools → Offline "
+"translation."
+msgstr ""
+"বইয়ের ভাষা অজানা।\n"
+"ভাষা… থেকে বেছে নিন অথবা সরঞ্জাম → অফলাইন অনুবাদ-এ উৎস ভাষা ঠিক করুন।"
+
+msgid "No offline model for %1 → %2."
+msgstr "%1 → %2-এর জন্য কোনো অফলাইন মডেল নেই।"
+
+#. TRANSLATORS: %1 and %2 are language names, %3 a size such as "21 MB".
+msgid ""
+"%1 → %2 needs a download of about %3.\n"
+"\n"
+"Download now?"
+msgstr ""
+"%1 → %2-এর জন্য প্রায় %3 ডাউনলোড করতে হবে।\n"
+"\n"
+"এখনই ডাউনলোড করবেন?"
+
+msgid "Download"
+msgstr "নামান"
+
+msgid ""
+"Free memory is low (%1 free, about %2 needed). KOReader could be closed by "
+"the system.\n"
+"\n"
+"Translate anyway?"
+msgstr ""
+"খালি মেমরি কম (%1 খালি, প্রায় %2 দরকার)। সিস্টেম KOReader বন্ধ করে দিতে পারে।\n"
+"\n"
+"তবুও অনুবাদ করবেন?"
+
+msgid "Translate"
+msgstr "অনুবাদ"
+
+msgid "Offline translation took too long and was stopped."
+msgstr "অফলাইন অনুবাদে খুব বেশি সময় লাগায় তা থামিয়ে দেওয়া হয়েছে।"
+
+msgid ""
+"Offline translation failed:\n"
+"%1"
+msgstr ""
+"অফলাইন অনুবাদ ব্যর্থ হয়েছে:\n"
+"%1"
+
+msgid "Languages for this book"
+msgstr "এই বইয়ের ভাষা"
+
+#. TRANSLATORS: Button in the per-book language dialog; %1 is a language name, e.g. "From: English".
+msgid "From: %1"
+msgstr "উৎস: %1"
+
+#. TRANSLATORS: Title of a language picker, and its first button: use the language from the book's metadata.
+msgid "Translate from"
+msgstr "যে ভাষা থেকে অনুবাদ"
+
+msgid "Book language"
+msgstr "বইয়ের ভাষা"
+
+msgid "To: %1"
+msgstr "লক্ষ্য: %1"
+
+#. TRANSLATORS: "Default" button: use the target language set in the plugin menu.
+msgid "Translate to"
+msgstr "যে ভাষায় অনুবাদ"
+
+msgid "Default"
+msgstr "পূর্বনির্ধারিত"
+
+msgid "Translate again"
+msgstr "আবার অনুবাদ করুন"
+
+msgid "No model for %1 in the model list."
+msgstr "মডেল তালিকায় %1-এর জন্য কোনো মডেল নেই।"
+
+msgid "Downloading %1 → %2 (%3)…"
+msgstr "%1 → %2 নামানো হচ্ছে (%3)…"
+
+msgid "Download cancelled."
+msgstr "নামানো বাতিল করা হয়েছে।"
+
+msgid ""
+"Download failed:\n"
+"%1"
+msgstr ""
+"নামানো ব্যর্থ হয়েছে:\n"
+"%1"
+
+msgid "Model installed."
+msgstr "মডেল ইনস্টল হয়েছে।"
+
+msgid "Fetching the model list…"
+msgstr "মডেল তালিকা আনা হচ্ছে…"
+
+msgid "Model list updated: %1 language pairs."
+msgstr "মডেল তালিকা হালনাগাদ হয়েছে: %1টি ভাষাজোড়া।"
+
+msgid ""
+"Could not update the model list:\n"
+"%1"
+msgstr ""
+"মডেল তালিকা হালনাগাদ করা যায়নি:\n"
+"%1"
+
+msgid "Delete the %1 model (%2)?"
+msgstr "%1 মডেলটি (%2) মুছবেন?"
+
+msgid "Delete"
+msgstr "মুছুন"
+
+#. TRANSLATORS: Tag after a model in the download list: Mozilla has not marked this model as released.
+msgid "preview"
+msgstr "প্রিভিউ"
+
+#. TRANSLATORS: Download menu entry grouping models by source language, e.g. "From English".
+msgid "From %1"
+msgstr "%1 থেকে"
+
+msgid "No models installed yet."
+msgstr "এখনও কোনো মডেল ইনস্টল করা হয়নি।"
+
+msgid "Offline translation is not supported on Android yet."
+msgstr "Android-এ অফলাইন অনুবাদ এখনও সমর্থিত নয়।"
+
+#. TRANSLATORS: %1 is a list of languages in order of priority, e.g. "Ukrainian, English".
+msgid "Translate to: %1"
+msgstr "লক্ষ্য ভাষা: %1"
+
+msgid ""
+"Each translation goes to the first language in this list that has a model "
+"for the book's language."
+msgstr ""
+"প্রতিটি অনুবাদ এই তালিকার প্রথম সেই ভাষায় হয়, যার জন্য বইয়ের ভাষা থেকে মডেল আছে।"
+
+msgid "Source language: %1"
+msgstr "উৎস ভাষা: %1"
+
+#. TRANSLATORS: Lower case; shown as the value in "Source language: %1".
+msgid "book language"
+msgstr "বইয়ের ভাষা"
+
+msgid "Used when the book does not say which language it is in."
+msgstr "বইয়ে তার ভাষা উল্লেখ না থাকলে এটি ব্যবহৃত হয়।"
+
+msgid "Source language"
+msgstr "উৎস ভাষা"
+
+msgid "Download models"
+msgstr "মডেল নামান"
+
+msgid "Installed models"
+msgstr "ইনস্টল করা মডেল"
+
+msgid "Install from a computer"
+msgstr "কম্পিউটার থেকে ইনস্টল করুন"
+
+msgid ""
+"Copy a model folder (for example en-uk) containing model.*.bin, vocab.*.spm "
+"and lex.*.bin into:\n"
+"\n"
+"%1\n"
+"\n"
+"Use tools/fetch-model.py from %2 to download one on a computer."
+msgstr ""
+"model.*.bin, vocab.*.spm ও lex.*.bin সহ একটি মডেল ফোল্ডার (যেমন en-uk) এখানে "
+"অনুলিপি করুন:\n"
+"\n"
+"%1\n"
+"\n"
+"কম্পিউটারে মডেল নামাতে %2 থেকে tools/fetch-model.py ব্যবহার করুন।"
+
+msgid "Refresh model list"
+msgstr "মডেল তালিকা হালনাগাদ করুন"
+
+msgid "About"
+msgstr "পরিচিতি"
+
+msgid ""
+"Offline translation %1\n"
+"\n"
+"Translation runs on this device with Mozilla's Firefox Translations models "
+"and the slimt engine (GPL-2.0).\n"
+"\n"
+"Source code: %2"
+msgstr ""
+"অফলাইন অনুবাদ %1\n"
+"\n"
+"Mozilla-র Firefox Translations মডেল ও slimt ইঞ্জিন (GPL-2.0) দিয়ে এই ডিভাইসেই "
+"অনুবাদ হয়।\n"
+"\n"
+"সোর্স কোড: %2"
+
+msgid "The translation engine stopped."
+msgstr "অনুবাদ ইঞ্জিন থেমে গেছে।"
+
+msgid ""
+"Translating offline…\n"
+"\n"
+"Tap to cancel."
+msgstr ""
+"অফলাইনে অনুবাদ হচ্ছে…\n"
+"\n"
+"বাতিল করতে টোকা দিন।"
+
+msgid "Copy"
+msgstr "নকল করুন"
+
+msgid "Translation copied."
+msgstr "অনুবাদ অনুলিপি করা হয়েছে।"
+
+#. TRANSLATORS: Button that opens the same text in KOReader's Google translator, which needs the internet.
+msgid "Google (online)"
+msgstr "Google (অনলাইন)"
+
+msgid "Close"
+msgstr "বন্ধ করুন"

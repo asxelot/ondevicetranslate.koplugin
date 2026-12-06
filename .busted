@@ -1,0 +1,10 @@
+return {
+  default = {
+    ROOT = { "spec" },
+    pattern = "_spec",
+    helper = "spec/helper.lua",
+    lua = "luajit",
+    ["exclude-tags"] = "real",
+  },
+  real = { ROOT = { "spec" }, pattern = "_spec", helper = "spec/helper.lua", lua = "luajit", tags = "real" },
+}

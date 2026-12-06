@@ -1,0 +1,274 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: ondevicetranslate.koplugin\n"
+"Language: sk\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Offline translation"
+msgstr "Offline preklad"
+
+msgid ""
+"Translates selected text on the device, without internet, using Mozilla's "
+"open translation models. Download a language pair once (about 20 MB) from "
+"Tools → Offline translation."
+msgstr ""
+"Prekladá vybraný text priamo v zariadení, bez internetu, pomocou otvorených "
+"prekladových modelov Mozilla. Jazykový pár stiahnite raz (asi 20 MB) v "
+"Nástroje → Offline preklad."
+
+msgid "Translate offline"
+msgstr "Preložiť offline"
+
+msgid ""
+"This device (%1) is not supported: no engine binary at\n"
+"%2"
+msgstr ""
+"Toto zariadenie (%1) nie je podporované: chýba spustiteľný súbor "
+"prekladového jadra v\n"
+"%2"
+
+msgid "Move up"
+msgstr "Posunúť nahor"
+
+msgid "Move down"
+msgstr "Posunúť nadol"
+
+msgid "Remove"
+msgstr "Odstrániť"
+
+msgid "Add language…"
+msgstr "Pridať jazyk…"
+
+msgid "Languages…"
+msgstr "Jazyky…"
+
+msgid ""
+"Source and target language are the same.\n"
+"Change them with Languages… or in Tools → Offline translation."
+msgstr ""
+"Zdrojový a cieľový jazyk sú rovnaké.\n"
+"Zmeňte ich cez Jazyky… alebo v Nástroje → Offline preklad."
+
+msgid ""
+"The book's language is unknown.\n"
+"Choose it with Languages… or set a source language in Tools → Offline "
+"translation."
+msgstr ""
+"Jazyk knihy nie je známy.\n"
+"Vyberte ho cez Jazyky… alebo nastavte zdrojový jazyk v Nástroje → Offline "
+"preklad."
+
+msgid "No offline model for %1 → %2."
+msgstr "Pre %1 → %2 nie je k dispozícii offline model."
+
+#. TRANSLATORS: %1 and %2 are language names, %3 a size such as "21 MB".
+msgid ""
+"%1 → %2 needs a download of about %3.\n"
+"\n"
+"Download now?"
+msgstr ""
+"%1 → %2 vyžaduje stiahnutie asi %3.\n"
+"\n"
+"Stiahnuť teraz?"
+
+msgid "Download"
+msgstr "Stiahnuť"
+
+msgid ""
+"Free memory is low (%1 free, about %2 needed). KOReader could be closed by "
+"the system.\n"
+"\n"
+"Translate anyway?"
+msgstr ""
+"Málo voľnej pamäte (voľných %1, potrebných asi %2). Systém by mohol KOReader "
+"ukončiť.\n"
+"\n"
+"Preložiť aj tak?"
+
+msgid "Translate"
+msgstr "Preložiť"
+
+msgid "Offline translation took too long and was stopped."
+msgstr "Offline preklad trval príliš dlho a bol zastavený."
+
+msgid ""
+"Offline translation failed:\n"
+"%1"
+msgstr ""
+"Offline preklad zlyhal:\n"
+"%1"
+
+msgid "Languages for this book"
+msgstr "Jazyky pre túto knihu"
+
+#. TRANSLATORS: Button in the per-book language dialog; %1 is a language name, e.g. "From: English".
+msgid "From: %1"
+msgstr "Z: %1"
+
+#. TRANSLATORS: Title of a language picker, and its first button: use the language from the book's metadata.
+msgid "Translate from"
+msgstr "Preložiť z"
+
+msgid "Book language"
+msgstr "Jazyk knihy"
+
+msgid "To: %1"
+msgstr "Do: %1"
+
+#. TRANSLATORS: "Default" button: use the target language set in the plugin menu.
+msgid "Translate to"
+msgstr "Preložiť do"
+
+msgid "Default"
+msgstr "Predvolené"
+
+msgid "Translate again"
+msgstr "Preložiť znova"
+
+msgid "No model for %1 in the model list."
+msgstr "V zozname modelov nie je model pre %1."
+
+msgid "Downloading %1 → %2 (%3)…"
+msgstr "Sťahovanie %1 → %2 (%3)…"
+
+msgid "Download cancelled."
+msgstr "Sťahovanie zrušené."
+
+msgid ""
+"Download failed:\n"
+"%1"
+msgstr ""
+"Sťahovanie zlyhalo:\n"
+"%1"
+
+msgid "Model installed."
+msgstr "Model nainštalovaný."
+
+msgid "Fetching the model list…"
+msgstr "Načítava sa zoznam modelov…"
+
+msgid "Model list updated: %1 language pairs."
+msgstr "Zoznam modelov aktualizovaný. Jazykových párov: %1."
+
+msgid ""
+"Could not update the model list:\n"
+"%1"
+msgstr ""
+"Zoznam modelov sa nepodarilo aktualizovať:\n"
+"%1"
+
+msgid "Delete the %1 model (%2)?"
+msgstr "Vymazať model %1 (%2)?"
+
+msgid "Delete"
+msgstr "Vymazať"
+
+#. TRANSLATORS: Tag after a model in the download list: Mozilla has not marked this model as released.
+msgid "preview"
+msgstr "testovací"
+
+#. TRANSLATORS: Download menu entry grouping models by source language, e.g. "From English".
+msgid "From %1"
+msgstr "Z: %1"
+
+msgid "No models installed yet."
+msgstr "Zatiaľ nie sú nainštalované žiadne modely."
+
+msgid "Offline translation is not supported on Android yet."
+msgstr "Offline preklad zatiaľ nie je v systéme Android podporovaný."
+
+#. TRANSLATORS: %1 is a list of languages in order of priority, e.g. "Ukrainian, English".
+msgid "Translate to: %1"
+msgstr "Preložiť do: %1"
+
+msgid ""
+"Each translation goes to the first language in this list that has a model "
+"for the book's language."
+msgstr ""
+"Každý preklad sa robí do prvého jazyka v tomto zozname, pre ktorý existuje "
+"model z jazyka knihy."
+
+msgid "Source language: %1"
+msgstr "Zdrojový jazyk: %1"
+
+#. TRANSLATORS: Lower case; shown as the value in "Source language: %1".
+msgid "book language"
+msgstr "jazyk knihy"
+
+msgid "Used when the book does not say which language it is in."
+msgstr "Použije sa, ak kniha neuvádza, v akom je jazyku."
+
+msgid "Source language"
+msgstr "Zdrojový jazyk"
+
+msgid "Download models"
+msgstr "Stiahnuť modely"
+
+msgid "Installed models"
+msgstr "Nainštalované modely"
+
+msgid "Install from a computer"
+msgstr "Inštalovať z počítača"
+
+msgid ""
+"Copy a model folder (for example en-uk) containing model.*.bin, vocab.*.spm "
+"and lex.*.bin into:\n"
+"\n"
+"%1\n"
+"\n"
+"Use tools/fetch-model.py from %2 to download one on a computer."
+msgstr ""
+"Skopírujte priečinok modelu (napríklad en-uk) so súbormi model.*.bin, "
+"vocab.*.spm a lex.*.bin do:\n"
+"\n"
+"%1\n"
+"\n"
+"Model môžete na počítači stiahnuť pomocou tools/fetch-model.py z %2."
+
+msgid "Refresh model list"
+msgstr "Aktualizovať zoznam modelov"
+
+msgid "About"
+msgstr "Informácia"
+
+msgid ""
+"Offline translation %1\n"
+"\n"
+"Translation runs on this device with Mozilla's Firefox Translations models "
+"and the slimt engine (GPL-2.0).\n"
+"\n"
+"Source code: %2"
+msgstr ""
+"Offline preklad %1\n"
+"\n"
+"Preklad prebieha v tomto zariadení pomocou modelov Mozilla Firefox "
+"Translations a prekladového jadra slimt (GPL-2.0).\n"
+"\n"
+"Zdrojový kód: %2"
+
+msgid "The translation engine stopped."
+msgstr "Prekladové jadro sa zastavilo."
+
+msgid ""
+"Translating offline…\n"
+"\n"
+"Tap to cancel."
+msgstr ""
+"Prebieha offline preklad…\n"
+"\n"
+"Ťuknutím zrušíte."
+
+msgid "Copy"
+msgstr "Kopírovať"
+
+msgid "Translation copied."
+msgstr "Preklad skopírovaný."
+
+#. TRANSLATORS: Button that opens the same text in KOReader's Google translator, which needs the internet.
+msgid "Google (online)"
+msgstr "Google (online)"
+
+msgid "Close"
+msgstr "Zatvoriť"

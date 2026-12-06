@@ -1,0 +1,271 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: ondevicetranslate.koplugin\n"
+"Language: ko_KR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Offline translation"
+msgstr "오프라인 번역"
+
+msgid ""
+"Translates selected text on the device, without internet, using Mozilla's "
+"open translation models. Download a language pair once (about 20 MB) from "
+"Tools → Offline translation."
+msgstr ""
+"인터넷 연결 없이 Mozilla의 오픈 번역 모델로 선택한 텍스트를 기기에서 번역합니"
+"다. 도구 → 오프라인 번역에서 언어 쌍을 한 번만 다운로드하세요(약 20 MB)."
+
+msgid "Translate offline"
+msgstr "오프라인 번역"
+
+msgid ""
+"This device (%1) is not supported: no engine binary at\n"
+"%2"
+msgstr ""
+"이 기기(%1)는 지원되지 않습니다. 다음 위치에 엔진 바이너리가 없습니다:\n"
+"%2"
+
+msgid "Move up"
+msgstr "위로 이동"
+
+msgid "Move down"
+msgstr "아래로 이동"
+
+msgid "Remove"
+msgstr "제거"
+
+msgid "Add language…"
+msgstr "언어 추가…"
+
+msgid "Languages…"
+msgstr "언어…"
+
+msgid ""
+"Source and target language are the same.\n"
+"Change them with Languages… or in Tools → Offline translation."
+msgstr ""
+"원본 언어와 대상 언어가 같습니다.\n"
+"언어… 또는 도구 → 오프라인 번역에서 변경하세요."
+
+msgid ""
+"The book's language is unknown.\n"
+"Choose it with Languages… or set a source language in Tools → Offline "
+"translation."
+msgstr ""
+"책 언어를 알 수 없습니다.\n"
+"언어…에서 선택하거나 도구 → 오프라인 번역에서 원본 언어를 설정하세요."
+
+msgid "No offline model for %1 → %2."
+msgstr "%1 → %2 오프라인 모델이 없습니다."
+
+#. TRANSLATORS: %1 and %2 are language names, %3 a size such as "21 MB".
+msgid ""
+"%1 → %2 needs a download of about %3.\n"
+"\n"
+"Download now?"
+msgstr ""
+"%1 → %2에는 약 %3의 다운로드가 필요합니다.\n"
+"\n"
+"지금 다운로드할까요?"
+
+msgid "Download"
+msgstr "다운로드"
+
+msgid ""
+"Free memory is low (%1 free, about %2 needed). KOReader could be closed by "
+"the system.\n"
+"\n"
+"Translate anyway?"
+msgstr ""
+"여유 메모리가 부족합니다(여유 %1, 필요 약 %2). 시스템이 KOReader를 종료할 수 "
+"있습니다.\n"
+"\n"
+"그래도 번역할까요?"
+
+msgid "Translate"
+msgstr "번역"
+
+msgid "Offline translation took too long and was stopped."
+msgstr "오프라인 번역이 너무 오래 걸려 중단되었습니다."
+
+msgid ""
+"Offline translation failed:\n"
+"%1"
+msgstr ""
+"오프라인 번역 실패:\n"
+"%1"
+
+msgid "Languages for this book"
+msgstr "이 책의 언어"
+
+#. TRANSLATORS: Button in the per-book language dialog; %1 is a language name, e.g. "From: English".
+msgid "From: %1"
+msgstr "원본: %1"
+
+#. TRANSLATORS: Title of a language picker, and its first button: use the language from the book's metadata.
+msgid "Translate from"
+msgstr "원본 언어"
+
+msgid "Book language"
+msgstr "책 언어"
+
+msgid "To: %1"
+msgstr "대상: %1"
+
+#. TRANSLATORS: "Default" button: use the target language set in the plugin menu.
+msgid "Translate to"
+msgstr "대상 언어"
+
+msgid "Default"
+msgstr "기본값"
+
+msgid "Translate again"
+msgstr "다시 번역"
+
+msgid "No model for %1 in the model list."
+msgstr "모델 목록에 %1 모델이 없습니다."
+
+msgid "Downloading %1 → %2 (%3)…"
+msgstr "%1 → %2 다운로드 중(%3)…"
+
+msgid "Download cancelled."
+msgstr "다운로드가 취소되었습니다."
+
+msgid ""
+"Download failed:\n"
+"%1"
+msgstr ""
+"다운로드 실패:\n"
+"%1"
+
+msgid "Model installed."
+msgstr "모델이 설치되었습니다."
+
+msgid "Fetching the model list…"
+msgstr "모델 목록을 가져오는 중…"
+
+msgid "Model list updated: %1 language pairs."
+msgstr "모델 목록이 업데이트되었습니다: 언어 쌍 %1개."
+
+msgid ""
+"Could not update the model list:\n"
+"%1"
+msgstr ""
+"모델 목록을 업데이트할 수 없습니다:\n"
+"%1"
+
+msgid "Delete the %1 model (%2)?"
+msgstr "%1 모델(%2)을 삭제할까요?"
+
+msgid "Delete"
+msgstr "삭제"
+
+#. TRANSLATORS: Tag after a model in the download list: Mozilla has not marked this model as released.
+msgid "preview"
+msgstr "미리 보기"
+
+#. TRANSLATORS: Download menu entry grouping models by source language, e.g. "From English".
+msgid "From %1"
+msgstr "%1에서"
+
+msgid "No models installed yet."
+msgstr "아직 설치된 모델이 없습니다."
+
+msgid "Offline translation is not supported on Android yet."
+msgstr "Android에서는 아직 오프라인 번역을 지원하지 않습니다."
+
+#. TRANSLATORS: %1 is a list of languages in order of priority, e.g. "Ukrainian, English".
+msgid "Translate to: %1"
+msgstr "대상 언어: %1"
+
+msgid ""
+"Each translation goes to the first language in this list that has a model "
+"for the book's language."
+msgstr ""
+"각 번역은 이 목록에서 책의 언어에 대한 모델이 있는 첫 번째 언어로 이루어집니"
+"다."
+
+msgid "Source language: %1"
+msgstr "원본 언어: %1"
+
+#. TRANSLATORS: Lower case; shown as the value in "Source language: %1".
+msgid "book language"
+msgstr "책 언어"
+
+msgid "Used when the book does not say which language it is in."
+msgstr "책에 언어 정보가 없을 때 사용됩니다."
+
+msgid "Source language"
+msgstr "원본 언어"
+
+msgid "Download models"
+msgstr "모델 다운로드"
+
+msgid "Installed models"
+msgstr "설치된 모델"
+
+msgid "Install from a computer"
+msgstr "컴퓨터에서 설치"
+
+msgid ""
+"Copy a model folder (for example en-uk) containing model.*.bin, vocab.*.spm "
+"and lex.*.bin into:\n"
+"\n"
+"%1\n"
+"\n"
+"Use tools/fetch-model.py from %2 to download one on a computer."
+msgstr ""
+"model.*.bin, vocab.*.spm, lex.*.bin이 들어 있는 모델 폴더(예: en-uk)를 다음 "
+"위치에 복사하세요:\n"
+"\n"
+"%1\n"
+"\n"
+"컴퓨터에서 %2의 tools/fetch-model.py로 모델을 다운로드할 수 있습니다."
+
+msgid "Refresh model list"
+msgstr "모델 목록 새로 고침"
+
+msgid "About"
+msgstr "정보"
+
+msgid ""
+"Offline translation %1\n"
+"\n"
+"Translation runs on this device with Mozilla's Firefox Translations models "
+"and the slimt engine (GPL-2.0).\n"
+"\n"
+"Source code: %2"
+msgstr ""
+"오프라인 번역 %1\n"
+"\n"
+"번역은 Mozilla의 Firefox Translations 모델과 slimt 엔진(GPL-2.0)을 사용해 이 "
+"기기에서 실행됩니다.\n"
+"\n"
+"소스 코드: %2"
+
+msgid "The translation engine stopped."
+msgstr "번역 엔진이 중지되었습니다."
+
+msgid ""
+"Translating offline…\n"
+"\n"
+"Tap to cancel."
+msgstr ""
+"오프라인 번역 중…\n"
+"\n"
+"탭하여 취소합니다."
+
+msgid "Copy"
+msgstr "복사"
+
+msgid "Translation copied."
+msgstr "번역이 복사되었습니다."
+
+#. TRANSLATORS: Button that opens the same text in KOReader's Google translator, which needs the internet.
+msgid "Google (online)"
+msgstr "Google (온라인)"
+
+msgid "Close"
+msgstr "닫기"

@@ -1,0 +1,272 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: ondevicetranslate.koplugin\n"
+"Language: nn\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Offline translation"
+msgstr "Fråkopla omsetjing"
+
+msgid ""
+"Translates selected text on the device, without internet, using Mozilla's "
+"open translation models. Download a language pair once (about 20 MB) from "
+"Tools → Offline translation."
+msgstr ""
+"Omset markert tekst på eininga, utan internett, med dei opne "
+"omsetjingsmodellane til Mozilla. Hent eit språkpar éin gong (om lag 20 MB) "
+"frå Verktøy → Fråkopla omsetjing."
+
+msgid "Translate offline"
+msgstr "Omset fråkopla"
+
+msgid ""
+"This device (%1) is not supported: no engine binary at\n"
+"%2"
+msgstr ""
+"Denne eininga (%1) er ikkje støtta: fann ingen motorbinærfil i\n"
+"%2"
+
+msgid "Move up"
+msgstr "Flytt opp"
+
+msgid "Move down"
+msgstr "Flytt ned"
+
+msgid "Remove"
+msgstr "Fjern"
+
+msgid "Add language…"
+msgstr "Legg til språk…"
+
+msgid "Languages…"
+msgstr "Språk…"
+
+msgid ""
+"Source and target language are the same.\n"
+"Change them with Languages… or in Tools → Offline translation."
+msgstr ""
+"Kjelde- og målspråket er det same.\n"
+"Endra dei med Språk… eller i Verktøy → Fråkopla omsetjing."
+
+msgid ""
+"The book's language is unknown.\n"
+"Choose it with Languages… or set a source language in Tools → Offline "
+"translation."
+msgstr ""
+"Språket i boka er ukjent.\n"
+"Vel det med Språk… eller set eit kjeldespråk i Verktøy → Fråkopla omsetjing."
+
+msgid "No offline model for %1 → %2."
+msgstr "Ingen fråkopla modell for %1 → %2."
+
+#. TRANSLATORS: %1 and %2 are language names, %3 a size such as "21 MB".
+msgid ""
+"%1 → %2 needs a download of about %3.\n"
+"\n"
+"Download now?"
+msgstr ""
+"%1 → %2 krev ei nedlasting på ca. %3.\n"
+"\n"
+"Last ned no?"
+
+msgid "Download"
+msgstr "Henta"
+
+msgid ""
+"Free memory is low (%1 free, about %2 needed). KOReader could be closed by "
+"the system.\n"
+"\n"
+"Translate anyway?"
+msgstr ""
+"Lite ledig minne (%1 ledig, om lag %2 trengst). Systemet kan lata att "
+"KOReader.\n"
+"\n"
+"Omsetja likevel?"
+
+msgid "Translate"
+msgstr "Omset"
+
+msgid "Offline translation took too long and was stopped."
+msgstr "Den fråkopla omsetjinga tok for lang tid og vart stoppa."
+
+msgid ""
+"Offline translation failed:\n"
+"%1"
+msgstr ""
+"Den fråkopla omsetjinga mislukkast:\n"
+"%1"
+
+msgid "Languages for this book"
+msgstr "Språk for denne boka"
+
+#. TRANSLATORS: Button in the per-book language dialog; %1 is a language name, e.g. "From: English".
+msgid "From: %1"
+msgstr "Frå: %1"
+
+#. TRANSLATORS: Title of a language picker, and its first button: use the language from the book's metadata.
+msgid "Translate from"
+msgstr "Omset frå"
+
+msgid "Book language"
+msgstr "Språket i boka"
+
+msgid "To: %1"
+msgstr "Til: %1"
+
+#. TRANSLATORS: "Default" button: use the target language set in the plugin menu.
+msgid "Translate to"
+msgstr "Omset til"
+
+msgid "Default"
+msgstr "Standard"
+
+msgid "Translate again"
+msgstr "Omset på nytt"
+
+msgid "No model for %1 in the model list."
+msgstr "Ingen modell for %1 i modellista."
+
+msgid "Downloading %1 → %2 (%3)…"
+msgstr "Hentar %1 → %2 (%3)…"
+
+msgid "Download cancelled."
+msgstr "Hentinga vart avbroten."
+
+msgid ""
+"Download failed:\n"
+"%1"
+msgstr ""
+"Hentinga mislukkast:\n"
+"%1"
+
+msgid "Model installed."
+msgstr "Modellen er installert."
+
+msgid "Fetching the model list…"
+msgstr "Hentar modellista…"
+
+msgid "Model list updated: %1 language pairs."
+msgstr "Modellista er oppdatert: %1 språkpar."
+
+msgid ""
+"Could not update the model list:\n"
+"%1"
+msgstr ""
+"Kunne ikkje oppdatera modellista:\n"
+"%1"
+
+msgid "Delete the %1 model (%2)?"
+msgstr "Sletta modellen %1 (%2)?"
+
+msgid "Delete"
+msgstr "Sletta"
+
+#. TRANSLATORS: Tag after a model in the download list: Mozilla has not marked this model as released.
+msgid "preview"
+msgstr "førehandsversjon"
+
+#. TRANSLATORS: Download menu entry grouping models by source language, e.g. "From English".
+msgid "From %1"
+msgstr "Frå %1"
+
+msgid "No models installed yet."
+msgstr "Ingen modellar er installerte enno."
+
+msgid "Offline translation is not supported on Android yet."
+msgstr "Fråkopla omsetjing er ikkje støtta på Android enno."
+
+#. TRANSLATORS: %1 is a list of languages in order of priority, e.g. "Ukrainian, English".
+msgid "Translate to: %1"
+msgstr "Omset til: %1"
+
+msgid ""
+"Each translation goes to the first language in this list that has a model "
+"for the book's language."
+msgstr ""
+"Kvar omsetjing går til det første språket i denne lista som har ein modell "
+"for språket i boka."
+
+msgid "Source language: %1"
+msgstr "Kjeldespråk: %1"
+
+#. TRANSLATORS: Lower case; shown as the value in "Source language: %1".
+msgid "book language"
+msgstr "språket i boka"
+
+msgid "Used when the book does not say which language it is in."
+msgstr "Vert brukt når boka ikkje seier kva språk ho er skriven på."
+
+msgid "Source language"
+msgstr "Kjeldespråk"
+
+msgid "Download models"
+msgstr "Hent modellar"
+
+msgid "Installed models"
+msgstr "Installerte modellar"
+
+msgid "Install from a computer"
+msgstr "Installer frå ei datamaskin"
+
+msgid ""
+"Copy a model folder (for example en-uk) containing model.*.bin, vocab.*.spm "
+"and lex.*.bin into:\n"
+"\n"
+"%1\n"
+"\n"
+"Use tools/fetch-model.py from %2 to download one on a computer."
+msgstr ""
+"Kopier ei modellmappe (til dømes en-uk) som inneheld model.*.bin, "
+"vocab.*.spm og lex.*.bin til:\n"
+"\n"
+"%1\n"
+"\n"
+"Bruk tools/fetch-model.py frå %2 for å henta ein på ei datamaskin."
+
+msgid "Refresh model list"
+msgstr "Oppdater modellista"
+
+msgid "About"
+msgstr "Om"
+
+msgid ""
+"Offline translation %1\n"
+"\n"
+"Translation runs on this device with Mozilla's Firefox Translations models "
+"and the slimt engine (GPL-2.0).\n"
+"\n"
+"Source code: %2"
+msgstr ""
+"Fråkopla omsetjing %1\n"
+"\n"
+"Omsetjinga køyrer på denne eininga med Firefox Translations-modellane til "
+"Mozilla og slimt-motoren (GPL-2.0).\n"
+"\n"
+"Kjeldekode: %2"
+
+msgid "The translation engine stopped."
+msgstr "Omsetjingsmotoren stoppa."
+
+msgid ""
+"Translating offline…\n"
+"\n"
+"Tap to cancel."
+msgstr ""
+"Omset fråkopla…\n"
+"\n"
+"Trykk for å avbryta."
+
+msgid "Copy"
+msgstr "Kopier"
+
+msgid "Translation copied."
+msgstr "Omsetjinga er kopiert."
+
+#. TRANSLATORS: Button that opens the same text in KOReader's Google translator, which needs the internet.
+msgid "Google (online)"
+msgstr "Google (på nett)"
+
+msgid "Close"
+msgstr "Lat att"

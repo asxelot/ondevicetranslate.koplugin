@@ -1,0 +1,17 @@
+describe("Layout.splitHeights", function()
+    local Layout
+    setup(function() Layout = require("ondevicetranslate_layout") end)
+
+    it("shows both in full when they fit", function()
+        assert.are.same({ 100, 50 }, { Layout.splitHeights(100, 50, 400) })
+    end)
+    it("gives a long translation the room a short original leaves", function()
+        assert.are.same({ 350, 50 }, { Layout.splitHeights(1000, 50, 400) })
+    end)
+    it("gives a long original the room a short translation leaves", function()
+        assert.are.same({ 100, 300 }, { Layout.splitHeights(100, 1000, 400) })
+    end)
+    it("gives the translation two thirds when both are long", function()
+        assert.are.same({ 266, 134 }, { Layout.splitHeights(1000, 1000, 400) })
+    end)
+end)

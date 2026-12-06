@@ -1,0 +1,268 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: ondevicetranslate.koplugin\n"
+"Language: zh_TW\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Offline translation"
+msgstr "離線翻譯"
+
+msgid ""
+"Translates selected text on the device, without internet, using Mozilla's "
+"open translation models. Download a language pair once (about 20 MB) from "
+"Tools → Offline translation."
+msgstr ""
+"不需網路，使用 Mozilla 的開放翻譯模型在裝置上翻譯選取的文字。只要從「工具 → "
+"離線翻譯」下載一次語言組合（約 20 MB）即可。"
+
+msgid "Translate offline"
+msgstr "離線翻譯"
+
+msgid ""
+"This device (%1) is not supported: no engine binary at\n"
+"%2"
+msgstr ""
+"不支援此裝置（%1），下列位置找不到引擎程式：\n"
+"%2"
+
+msgid "Move up"
+msgstr "上移"
+
+msgid "Move down"
+msgstr "下移"
+
+msgid "Remove"
+msgstr "移除"
+
+msgid "Add language…"
+msgstr "新增語言…"
+
+msgid "Languages…"
+msgstr "語言…"
+
+msgid ""
+"Source and target language are the same.\n"
+"Change them with Languages… or in Tools → Offline translation."
+msgstr ""
+"來源語言與目標語言相同。\n"
+"請透過「語言…」或在「工具 → 離線翻譯」中變更。"
+
+msgid ""
+"The book's language is unknown.\n"
+"Choose it with Languages… or set a source language in Tools → Offline "
+"translation."
+msgstr ""
+"書籍語言不明。\n"
+"請透過「語言…」選擇，或在「工具 → 離線翻譯」中設定來源語言。"
+
+msgid "No offline model for %1 → %2."
+msgstr "沒有 %1 → %2 的離線模型。"
+
+#. TRANSLATORS: %1 and %2 are language names, %3 a size such as "21 MB".
+msgid ""
+"%1 → %2 needs a download of about %3.\n"
+"\n"
+"Download now?"
+msgstr ""
+"%1 → %2 需要下載約 %3。\n"
+"\n"
+"現在下載嗎？"
+
+msgid "Download"
+msgstr "下載"
+
+msgid ""
+"Free memory is low (%1 free, about %2 needed). KOReader could be closed by "
+"the system.\n"
+"\n"
+"Translate anyway?"
+msgstr ""
+"可用記憶體不足（剩餘 %1，約需 %2）。KOReader 可能會被系統關閉。\n"
+"\n"
+"仍要翻譯嗎？"
+
+msgid "Translate"
+msgstr "翻譯"
+
+msgid "Offline translation took too long and was stopped."
+msgstr "離線翻譯耗時過久，已停止。"
+
+msgid ""
+"Offline translation failed:\n"
+"%1"
+msgstr ""
+"離線翻譯失敗：\n"
+"%1"
+
+msgid "Languages for this book"
+msgstr "本書的語言"
+
+#. TRANSLATORS: Button in the per-book language dialog; %1 is a language name, e.g. "From: English".
+msgid "From: %1"
+msgstr "來源語言：%1"
+
+#. TRANSLATORS: Title of a language picker, and its first button: use the language from the book's metadata.
+msgid "Translate from"
+msgstr "翻譯自"
+
+msgid "Book language"
+msgstr "書籍語言"
+
+msgid "To: %1"
+msgstr "目標語言：%1"
+
+#. TRANSLATORS: "Default" button: use the target language set in the plugin menu.
+msgid "Translate to"
+msgstr "翻譯成"
+
+msgid "Default"
+msgstr "預設值"
+
+msgid "Translate again"
+msgstr "重新翻譯"
+
+msgid "No model for %1 in the model list."
+msgstr "模型清單中沒有 %1 的模型。"
+
+msgid "Downloading %1 → %2 (%3)…"
+msgstr "正在下載 %1 → %2（%3）…"
+
+msgid "Download cancelled."
+msgstr "已取消下載。"
+
+msgid ""
+"Download failed:\n"
+"%1"
+msgstr ""
+"下載失敗：\n"
+"%1"
+
+msgid "Model installed."
+msgstr "模型已安裝。"
+
+msgid "Fetching the model list…"
+msgstr "正在取得模型清單…"
+
+msgid "Model list updated: %1 language pairs."
+msgstr "模型清單已更新：%1 個語言組合。"
+
+msgid ""
+"Could not update the model list:\n"
+"%1"
+msgstr ""
+"無法更新模型清單：\n"
+"%1"
+
+msgid "Delete the %1 model (%2)?"
+msgstr "要刪除 %1 模型（%2）嗎？"
+
+msgid "Delete"
+msgstr "刪除"
+
+#. TRANSLATORS: Tag after a model in the download list: Mozilla has not marked this model as released.
+msgid "preview"
+msgstr "預覽版"
+
+#. TRANSLATORS: Download menu entry grouping models by source language, e.g. "From English".
+msgid "From %1"
+msgstr "從 %1 翻譯"
+
+msgid "No models installed yet."
+msgstr "尚未安裝任何模型。"
+
+msgid "Offline translation is not supported on Android yet."
+msgstr "Android 上尚不支援離線翻譯。"
+
+#. TRANSLATORS: %1 is a list of languages in order of priority, e.g. "Ukrainian, English".
+msgid "Translate to: %1"
+msgstr "翻譯成：%1"
+
+msgid ""
+"Each translation goes to the first language in this list that has a model "
+"for the book's language."
+msgstr "每次翻譯都會使用此清單中第一個具有書籍語言模型的語言。"
+
+msgid "Source language: %1"
+msgstr "來源語言：%1"
+
+#. TRANSLATORS: Lower case; shown as the value in "Source language: %1".
+msgid "book language"
+msgstr "書籍語言"
+
+msgid "Used when the book does not say which language it is in."
+msgstr "書籍未標示語言時使用。"
+
+msgid "Source language"
+msgstr "來源語言"
+
+msgid "Download models"
+msgstr "下載模型"
+
+msgid "Installed models"
+msgstr "已安裝的模型"
+
+msgid "Install from a computer"
+msgstr "從電腦安裝"
+
+msgid ""
+"Copy a model folder (for example en-uk) containing model.*.bin, vocab.*.spm "
+"and lex.*.bin into:\n"
+"\n"
+"%1\n"
+"\n"
+"Use tools/fetch-model.py from %2 to download one on a computer."
+msgstr ""
+"將模型資料夾（例如 en-uk，內含 model.*.bin、vocab.*.spm 和 lex.*.bin）複製"
+"到：\n"
+"\n"
+"%1\n"
+"\n"
+"可在電腦上使用 %2 中的 tools/fetch-model.py 下載模型。"
+
+msgid "Refresh model list"
+msgstr "重新整理模型清單"
+
+msgid "About"
+msgstr "關於"
+
+msgid ""
+"Offline translation %1\n"
+"\n"
+"Translation runs on this device with Mozilla's Firefox Translations models "
+"and the slimt engine (GPL-2.0).\n"
+"\n"
+"Source code: %2"
+msgstr ""
+"離線翻譯 %1\n"
+"\n"
+"翻譯在本裝置上執行，使用 Mozilla 的 Firefox Translations 模型與 slimt 引擎"
+"（GPL-2.0）。\n"
+"\n"
+"原始碼：%2"
+
+msgid "The translation engine stopped."
+msgstr "翻譯引擎已停止。"
+
+msgid ""
+"Translating offline…\n"
+"\n"
+"Tap to cancel."
+msgstr ""
+"正在離線翻譯…\n"
+"\n"
+"點擊以取消。"
+
+msgid "Copy"
+msgstr "複製"
+
+msgid "Translation copied."
+msgstr "已複製譯文。"
+
+#. TRANSLATORS: Button that opens the same text in KOReader's Google translator, which needs the internet.
+msgid "Google (online)"
+msgstr "Google（線上）"
+
+msgid "Close"
+msgstr "關閉"

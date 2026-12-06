@@ -1,0 +1,160 @@
+diff --git a/app/main.cc b/app/main.cc
+index ae07725..b16cc50 100644
+--- a/app/main.cc
++++ b/app/main.cc
+@@ -1,4 +1,6 @@
+ #include <chrono>
++#include <fstream>
++#include <iterator>
+ #include <cstdio>
+ #include <cstdlib>
+ #include <future>
+@@ -35,6 +37,7 @@ struct Options {
+ 
+   bool async = false;
+   bool version = false;
++  bool server = false;
+ 
+   template <class App>
+   void setup_onto(App &app) {
+@@ -54,6 +57,7 @@ struct Options {
+     app.add_option("--poll", poll, "Seconds to poll a long request to report");
+     app.add_flag("--version", version, "Display version");
+     app.add_flag("--async", async, "Try async backend");
++    app.add_flag("--server", server, "Line-oriented server: READY, then one escaped OK/ERR line per escaped input line");
+ 
+     service.setup_onto(app);
+     model.setup_onto(app);
+@@ -180,6 +184,121 @@ void run(const Options &options) {
+   // fprintf(stdout, "wps: %f\n", wps.value());
+ }
+ 
++// ---- ondevicetranslate.koplugin: line-oriented server mode ----
++// Protocol: after loading prints "READY" (or "ERR <msg>" and exits 1). Then
++// for every input line prints exactly one line, "OK <text>" or "ERR <msg>".
++// Text is escaped: backslash -> "\\", LF -> "\n"; CR is dropped.
++std::string ot_escape(const std::string &s) {
++  std::string out;
++  out.reserve(s.size() + 8);
++  for (char c : s) {
++    if (c == '\\') {
++      out += "\\\\";
++    } else if (c == '\n') {
++      out += "\\n";
++    } else if (c != '\r') {
++      out += c;
++    }
++  }
++  return out;
++}
++
++std::string ot_unescape(const std::string &s) {
++  std::string out;
++  out.reserve(s.size());
++  for (size_t i = 0; i < s.size(); ++i) {
++    if (s[i] == '\\' && i + 1 < s.size() && (s[i + 1] == 'n' || s[i + 1] == '\\')) {
++      out += (s[i + 1] == 'n') ? '\n' : '\\';
++      ++i;
++    } else if (s[i] != '\r') {
++      out += s[i];
++    }
++  }
++  return out;
++}
++
++// Reads "enc-depth: N" / "dec-depth: N" from the model.yml embedded in a
++// marian binary model, unless the user fixed them on the command line.
++void ot_apply_depths(const std::string &path, slimt::Model::Config &config,
++                     bool enc_fixed, bool dec_fixed) {
++  std::ifstream in(path, std::ios::binary);
++  if (!in) {
++    return;
++  }
++  std::string data((std::istreambuf_iterator<char>(in)),
++                   std::istreambuf_iterator<char>());
++  auto read = [&data](const char *key, size_t &out) {
++    std::string needle = std::string("\n") + key + ": ";
++    size_t pos = data.find(needle);
++    if (pos == std::string::npos) {
++      return;
++    }
++    size_t value = strtoul(data.c_str() + pos + needle.size(), nullptr, 10);
++    if (value > 0 && value < 64) {  // NOLINT
++      out = value;
++    }
++  };
++  if (!enc_fixed) {
++    read("enc-depth", config.encoder_layers);
++  }
++  if (!dec_fixed) {
++    read("dec-depth", config.decoder_layers);
++  }
++}
++
++int run_server(const Options &options, bool enc_fixed, bool dec_fixed) {
++  using namespace slimt;  // NOLINT
++  auto make = [&](const std::string &root,
++                  const Package<std::string> &files) -> Ptr<Model> {
++    Package<std::string> package{
++        .model = prefix(root, files.model),            //
++        .vocabulary = prefix(root, files.vocabulary),  //
++        .shortlist = prefix(root, files.shortlist),    //
++        .ssplit = prefix(root, files.ssplit)           //
++    };
++    std::ifstream probe(package.model, std::ios::binary);
++    if (!probe) {
++      throw std::runtime_error("cannot open model: " + package.model);
++    }
++    Model::Config config = options.model;
++    ot_apply_depths(package.model, config, enc_fixed, dec_fixed);
++    return std::make_shared<Model>(config, package);
++  };
++
++  Ptr<Model> model = nullptr;
++  Ptr<Model> follow = nullptr;
++  try {
++    model = make(options.root, options.translator);
++    if (!options.follow_root.empty()) {
++      follow = make(options.follow_root, options.follow);
++    }
++  } catch (const std::exception &e) {
++    fprintf(stdout, "ERR %s\n", ot_escape(e.what()).c_str());
++    fflush(stdout);
++    return 1;
++  }
++
++  Blocking service(options.service);
++  fprintf(stdout, "READY\n");
++  fflush(stdout);
++
++  std::string line;
++  while (std::getline(std::cin, line)) {
++    try {
++      std::string source = ot_unescape(line);
++      slimt::Options opts{.alignment = false};
++      std::vector<Response> responses =
++          follow ? service.pivot(model, follow, {std::move(source)}, opts)
++                 : service.translate(model, {std::move(source)}, opts);
++      fprintf(stdout, "OK %s\n", ot_escape(responses[0].target.text).c_str());
++    } catch (const std::exception &e) {
++      fprintf(stdout, "ERR %s\n", ot_escape(e.what()).c_str());
++    }
++    fflush(stdout);
++  }
++  return 0;
++}
++
+ int main(int argc, char *argv[]) {
+   CLI::App app{"slimt"};
+   std::string task;
+@@ -189,6 +308,10 @@ int main(int argc, char *argv[]) {
+ 
+   try {
+     app.parse(argc, argv);
++    if (options.server) {
++      return run_server(options, app.count("--encoder-layers") > 0,
++                        app.count("--decoder-layers") > 0);
++    }
+     run(options);
+   } catch (const CLI::ParseError &e) {
+     exit(app.exit(e));

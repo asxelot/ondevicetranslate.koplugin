@@ -1,0 +1,275 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: ondevicetranslate.koplugin\n"
+"Language: hu\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Offline translation"
+msgstr "Offline fordítás"
+
+msgid ""
+"Translates selected text on the device, without internet, using Mozilla's "
+"open translation models. Download a language pair once (about 20 MB) from "
+"Tools → Offline translation."
+msgstr ""
+"A kijelölt szöveget az eszközön, internet nélkül fordítja le a Mozilla nyílt "
+"fordítási modelljeivel. Egy nyelvpárt csak egyszer kell letölteni (kb. 20 "
+"MB) a Segédeszközök → Offline fordítás menüből."
+
+msgid "Translate offline"
+msgstr "Fordítás offline"
+
+msgid ""
+"This device (%1) is not supported: no engine binary at\n"
+"%2"
+msgstr ""
+"Ez az eszköz (%1) nem támogatott: nincs fordítómotor-bináris itt:\n"
+"%2"
+
+msgid "Move up"
+msgstr "Mozgatás fel"
+
+msgid "Move down"
+msgstr "Mozgatás le"
+
+msgid "Remove"
+msgstr "Eltávolítás"
+
+msgid "Add language…"
+msgstr "Nyelv hozzáadása…"
+
+msgid "Languages…"
+msgstr "Nyelvek…"
+
+msgid ""
+"Source and target language are the same.\n"
+"Change them with Languages… or in Tools → Offline translation."
+msgstr ""
+"A forrás- és a célnyelv azonos.\n"
+"Módosítsa őket a Nyelvek… gombbal vagy a Segédeszközök → Offline fordítás "
+"menüben."
+
+msgid ""
+"The book's language is unknown.\n"
+"Choose it with Languages… or set a source language in Tools → Offline "
+"translation."
+msgstr ""
+"A könyv nyelve ismeretlen.\n"
+"Válassza ki a Nyelvek… gombbal, vagy állítson be forrásnyelvet a "
+"Segédeszközök → Offline fordítás menüben."
+
+msgid "No offline model for %1 → %2."
+msgstr "Nincs offline modell ehhez: %1 → %2."
+
+#. TRANSLATORS: %1 and %2 are language names, %3 a size such as "21 MB".
+msgid ""
+"%1 → %2 needs a download of about %3.\n"
+"\n"
+"Download now?"
+msgstr ""
+"A(z) %1 → %2 fordításhoz kb. %3 letöltése szükséges.\n"
+"\n"
+"Letölti most?"
+
+msgid "Download"
+msgstr "Letöltés"
+
+msgid ""
+"Free memory is low (%1 free, about %2 needed). KOReader could be closed by "
+"the system.\n"
+"\n"
+"Translate anyway?"
+msgstr ""
+"Kevés a szabad memória (%1 szabad, kb. %2 szükséges). A rendszer "
+"leállíthatja a KOReader alkalmazást.\n"
+"\n"
+"Mégis lefordítja?"
+
+msgid "Translate"
+msgstr "Fordítás"
+
+msgid "Offline translation took too long and was stopped."
+msgstr "Az offline fordítás túl sokáig tartott, ezért leállt."
+
+msgid ""
+"Offline translation failed:\n"
+"%1"
+msgstr ""
+"Az offline fordítás sikertelen:\n"
+"%1"
+
+msgid "Languages for this book"
+msgstr "A könyv nyelvei"
+
+#. TRANSLATORS: Button in the per-book language dialog; %1 is a language name, e.g. "From: English".
+msgid "From: %1"
+msgstr "Forrás: %1"
+
+#. TRANSLATORS: Title of a language picker, and its first button: use the language from the book's metadata.
+msgid "Translate from"
+msgstr "Fordítás erről a nyelvről"
+
+msgid "Book language"
+msgstr "A könyv nyelve"
+
+msgid "To: %1"
+msgstr "Cél: %1"
+
+#. TRANSLATORS: "Default" button: use the target language set in the plugin menu.
+msgid "Translate to"
+msgstr "Fordítás erre a nyelvre"
+
+msgid "Default"
+msgstr "Alapértelmezés"
+
+msgid "Translate again"
+msgstr "Újrafordítás"
+
+msgid "No model for %1 in the model list."
+msgstr "A modellistában nincs modell ehhez: %1."
+
+msgid "Downloading %1 → %2 (%3)…"
+msgstr "Letöltés: %1 → %2 (%3)…"
+
+msgid "Download cancelled."
+msgstr "Letöltés megszakítva."
+
+msgid ""
+"Download failed:\n"
+"%1"
+msgstr ""
+"A letöltés sikertelen:\n"
+"%1"
+
+msgid "Model installed."
+msgstr "Modell telepítve."
+
+msgid "Fetching the model list…"
+msgstr "Modellista lekérése…"
+
+msgid "Model list updated: %1 language pairs."
+msgstr "Modellista frissítve: %1 nyelvpár."
+
+msgid ""
+"Could not update the model list:\n"
+"%1"
+msgstr ""
+"Nem sikerült frissíteni a modellistát:\n"
+"%1"
+
+msgid "Delete the %1 model (%2)?"
+msgstr "Törli a(z) %1 modellt (%2)?"
+
+msgid "Delete"
+msgstr "Törlés"
+
+#. TRANSLATORS: Tag after a model in the download list: Mozilla has not marked this model as released.
+msgid "preview"
+msgstr "előzetes"
+
+#. TRANSLATORS: Download menu entry grouping models by source language, e.g. "From English".
+msgid "From %1"
+msgstr "Forrásnyelv: %1"
+
+msgid "No models installed yet."
+msgstr "Még nincs telepített modell."
+
+msgid "Offline translation is not supported on Android yet."
+msgstr "Az offline fordítás Androidon még nem támogatott."
+
+#. TRANSLATORS: %1 is a list of languages in order of priority, e.g. "Ukrainian, English".
+msgid "Translate to: %1"
+msgstr "Fordítás erre a nyelvre: %1"
+
+msgid ""
+"Each translation goes to the first language in this list that has a model "
+"for the book's language."
+msgstr ""
+"Minden fordítás a lista első olyan nyelvére készül, amelyhez van modell a "
+"könyv nyelvéből."
+
+msgid "Source language: %1"
+msgstr "Forrásnyelv: %1"
+
+#. TRANSLATORS: Lower case; shown as the value in "Source language: %1".
+msgid "book language"
+msgstr "a könyv nyelve"
+
+msgid "Used when the book does not say which language it is in."
+msgstr "Akkor használatos, ha a könyv nem adja meg, milyen nyelvű."
+
+msgid "Source language"
+msgstr "Forrásnyelv"
+
+msgid "Download models"
+msgstr "Modellek letöltése"
+
+msgid "Installed models"
+msgstr "Telepített modellek"
+
+msgid "Install from a computer"
+msgstr "Telepítés számítógépről"
+
+msgid ""
+"Copy a model folder (for example en-uk) containing model.*.bin, vocab.*.spm "
+"and lex.*.bin into:\n"
+"\n"
+"%1\n"
+"\n"
+"Use tools/fetch-model.py from %2 to download one on a computer."
+msgstr ""
+"Másoljon egy modellmappát (például en-uk), amely tartalmazza a model.*.bin, "
+"vocab.*.spm és lex.*.bin fájlokat, ide:\n"
+"\n"
+"%1\n"
+"\n"
+"Modell számítógépen történő letöltéséhez használja a tools/fetch-model.py "
+"szkriptet innen: %2."
+
+msgid "Refresh model list"
+msgstr "Modellista frissítése"
+
+msgid "About"
+msgstr "Névjegy"
+
+msgid ""
+"Offline translation %1\n"
+"\n"
+"Translation runs on this device with Mozilla's Firefox Translations models "
+"and the slimt engine (GPL-2.0).\n"
+"\n"
+"Source code: %2"
+msgstr ""
+"Offline fordítás %1\n"
+"\n"
+"A fordítás ezen az eszközön fut, a Mozilla Firefox Translations modelljeivel "
+"és a slimt motorral (GPL-2.0).\n"
+"\n"
+"Forráskód: %2"
+
+msgid "The translation engine stopped."
+msgstr "A fordítómotor leállt."
+
+msgid ""
+"Translating offline…\n"
+"\n"
+"Tap to cancel."
+msgstr ""
+"Offline fordítás folyamatban…\n"
+"\n"
+"Koppintson a megszakításhoz."
+
+msgid "Copy"
+msgstr "Másolás"
+
+msgid "Translation copied."
+msgstr "Fordítás másolva."
+
+#. TRANSLATORS: Button that opens the same text in KOReader's Google translator, which needs the internet.
+msgid "Google (online)"
+msgstr "Google (online)"
+
+msgid "Close"
+msgstr "Bezárás"

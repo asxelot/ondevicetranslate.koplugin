@@ -1,0 +1,194 @@
+{
+ "generated": "2026-12-05T00:45:36Z",
+ "baseUrl": "https://storage.googleapis.com/moz-fx-translations-data--303e-prod-translations-data",
+ "models": {
+  "en-uk": [
+   {
+    "architecture": "base-memory",
+    "releaseStatus": "Release",
+    "sourceLanguage": "en",
+    "targetLanguage": "uk",
+    "files": {
+     "lexicalShortlist": {
+      "path": "models/en-uk/docmt-vocab_a2OVwdI-Sg-SBZ_0Joqb0w/exported/lex.50.50.enuk.s2t.bin.gz"
+     },
+     "model": {
+      "path": "models/en-uk/docmt-vocab_a2OVwdI-Sg-SBZ_0Joqb0w/exported/model.enuk.intgemm.alphas.bin.gz",
+      "uncompressedSize": 31561787,
+      "uncompressedHash": "ed8bb4a811e1c45a259e91052080d25e5c8b4e2df0e59cb1521c04a57855ef97"
+     },
+     "vocab": {
+      "path": "models/en-uk/docmt-vocab_a2OVwdI-Sg-SBZ_0Joqb0w/exported/vocab.enuk.spm.gz"
+     }
+    },
+    "modelStatistics": {
+     "parameters": 31248966,
+     "encoderParameters": 10646820,
+     "decoderParameters": 8314144
+    },
+    "metrics": {
+     "flores200-plus": {
+      "bleu": 30.5611,
+      "chrf": 59.4981,
+      "chrfpp": 56.5482,
+      "comet22": 0.8785,
+      "llm-ref": 4.436,
+      "metricx24-qe": 2.6038,
+      "metricx24": 2.8918,
+      "spbleu": 39.996
+     }
+    }
+   },
+   {
+    "architecture": "tiny",
+    "releaseStatus": null,
+    "sourceLanguage": "en",
+    "targetLanguage": "uk",
+    "files": {
+     "lexicalShortlist": {
+      "path": "models/en-uk/spring-2024_J4QWVDPJQdOGbUB0xfzj1Q/exported/lex.50.50.enuk.s2t.bin.gz"
+     },
+     "model": {
+      "path": "models/en-uk/spring-2024_J4QWVDPJQdOGbUB0xfzj1Q/exported/model.enuk.intgemm.alphas.bin.gz",
+      "uncompressedSize": 17141051,
+      "uncompressedHash": "66d2bc90cf1079743afb8c71e95182007c884c8f8a511685c1d47edda4a3e8af"
+     },
+     "vocab": {
+      "path": "models/en-uk/spring-2024_J4QWVDPJQdOGbUB0xfzj1Q/exported/vocab.enuk.spm.gz"
+     }
+    },
+    "modelStatistics": {
+     "parameters": 16907062,
+     "encoderParameters": 6314532,
+     "decoderParameters": 2400528
+    },
+    "metrics": {
+     "flores200-plus": {
+      "bleu": 29.1364,
+      "chrf": 58.2554,
+      "chrfpp": 55.2687,
+      "comet22": 0.8606,
+      "llm-ref": 4.326,
+      "metricx24-qe": 3.1142,
+      "metricx24": 3.493,
+      "spbleu": 38.1428
+     }
+    }
+   }
+  ],
+  "uk-en": [
+   {
+    "architecture": "tiny",
+    "releaseStatus": "Release",
+    "sourceLanguage": "uk",
+    "targetLanguage": "en",
+    "files": {
+     "lexicalShortlist": {
+      "path": "models/uk-en/spring-2024_WEPBsc-zQWSDn34b5KFscw/exported/lex.50.50.uken.s2t.bin.gz"
+     },
+     "model": {
+      "path": "models/uk-en/spring-2024_WEPBsc-zQWSDn34b5KFscw/exported/model.uken.intgemm.alphas.bin.gz",
+      "uncompressedSize": 17141051,
+      "uncompressedHash": "2e7b8bc9d2569d8b4ae244e964cdc343a0aa3735cc83ecb664be84a37cb45f48"
+     },
+     "vocab": {
+      "path": "models/uk-en/spring-2024_WEPBsc-zQWSDn34b5KFscw/exported/vocab.uken.spm.gz"
+     }
+    },
+    "modelStatistics": {
+     "parameters": 16907062,
+     "encoderParameters": 6314532,
+     "decoderParameters": 2400528
+    },
+    "metrics": {
+     "flores200-plus": {
+      "bleu": 33.8186,
+      "chrf": 61.7794,
+      "chrfpp": 59.8328,
+      "comet22": 0.8463,
+      "llm-ref": 4.316,
+      "metricx24-qe": 3.3321,
+      "metricx24": 3.5894,
+      "spbleu": 37.3179
+     }
+    }
+   }
+  ],
+  "en-de": [
+   {
+    "architecture": "base-memory",
+    "releaseStatus": "Release",
+    "sourceLanguage": "en",
+    "targetLanguage": "de",
+    "files": {
+     "lexicalShortlist": {
+      "path": "models/en-de/retrain_hr_fix_names_SCgGhxUPQ2WAECHLRtzrMg/exported/lex.50.50.ende.s2t.bin.gz"
+     },
+     "model": {
+      "path": "models/en-de/retrain_hr_fix_names_SCgGhxUPQ2WAECHLRtzrMg/exported/model.ende.intgemm.alphas.bin.gz",
+      "uncompressedSize": 31561787,
+      "uncompressedHash": "8df29d9494d19f47fd5d97c6a73474c6f657e9f81c1a607c431d02befdf3810f"
+     },
+     "vocab": {
+      "path": "models/en-de/retrain_hr_fix_names_SCgGhxUPQ2WAECHLRtzrMg/exported/vocab.ende.spm.gz"
+     }
+    },
+    "modelStatistics": {
+     "parameters": 31248966,
+     "encoderParameters": 10646820,
+     "decoderParameters": 8314144
+    },
+    "metrics": {
+     "flores200-plus": {
+      "bleu": 39.6541,
+      "chrf": 65.9441,
+      "chrfpp": 63.5545,
+      "comet22": 0.867,
+      "llm-ref": 4.452,
+      "metricx24-qe": 0.9237,
+      "metricx24": 1.0491,
+      "spbleu": 46.4352
+     }
+    }
+   }
+  ],
+  "ru-en": [
+   {
+    "architecture": "tiny",
+    "releaseStatus": "Release Desktop",
+    "sourceLanguage": "ru",
+    "targetLanguage": "en",
+    "files": {
+     "lexicalShortlist": {
+      "path": "models/ru-en/spring-2024_QrcdYgbwS7e7xbhtOSdoNQ/exported/lex.50.50.ruen.s2t.bin.gz"
+     },
+     "model": {
+      "path": "models/ru-en/spring-2024_QrcdYgbwS7e7xbhtOSdoNQ/exported/model.ruen.intgemm.alphas.bin.gz",
+      "uncompressedSize": 17141051,
+      "uncompressedHash": "b1d85c13cfbb05e1d326dd6f0fb5ef270a2011b547450260f96567a93f446c94"
+     },
+     "vocab": {
+      "path": "models/ru-en/spring-2024_QrcdYgbwS7e7xbhtOSdoNQ/exported/vocab.ruen.spm.gz"
+     }
+    },
+    "modelStatistics": {
+     "parameters": 16907062,
+     "encoderParameters": 6314532,
+     "decoderParameters": 2400528
+    },
+    "metrics": {
+     "flores200-plus": {
+      "bleu": 30.2989,
+      "chrf": 59.635,
+      "chrfpp": 57.4888,
+      "comet22": 0.8424,
+      "llm-ref": 4.332,
+      "metricx24-qe": 3.1342,
+      "metricx24": 3.4229,
+      "spbleu": 33.9991
+     }
+    }
+   }
+  ]
+ }
+}

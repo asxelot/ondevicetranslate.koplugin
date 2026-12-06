@@ -1,0 +1,272 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: ondevicetranslate.koplugin\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Offline translation"
+msgstr "Çevrimdışı çeviri"
+
+msgid ""
+"Translates selected text on the device, without internet, using Mozilla's "
+"open translation models. Download a language pair once (about 20 MB) from "
+"Tools → Offline translation."
+msgstr ""
+"Seçili metni cihazda, internet olmadan, Mozilla'nın açık çeviri modelleriyle "
+"çevirir. Bir dil çiftini Araçlar → Çevrimdışı çeviri bölümünden bir kez "
+"indirin (yaklaşık 20 MB)."
+
+msgid "Translate offline"
+msgstr "Çevrimdışı çevir"
+
+msgid ""
+"This device (%1) is not supported: no engine binary at\n"
+"%2"
+msgstr ""
+"Bu cihaz (%1) desteklenmiyor: şu konumda çeviri motoru dosyası yok:\n"
+"%2"
+
+msgid "Move up"
+msgstr "Yukarı taşı"
+
+msgid "Move down"
+msgstr "Aşağı taşı"
+
+msgid "Remove"
+msgstr "Kaldır"
+
+msgid "Add language…"
+msgstr "Dil ekle…"
+
+msgid "Languages…"
+msgstr "Diller…"
+
+msgid ""
+"Source and target language are the same.\n"
+"Change them with Languages… or in Tools → Offline translation."
+msgstr ""
+"Kaynak ve hedef dil aynı.\n"
+"Diller… ile veya Araçlar → Çevrimdışı çeviri bölümünden değiştirin."
+
+msgid ""
+"The book's language is unknown.\n"
+"Choose it with Languages… or set a source language in Tools → Offline "
+"translation."
+msgstr ""
+"Kitabın dili bilinmiyor.\n"
+"Diller… ile seçin veya Araçlar → Çevrimdışı çeviri bölümünden bir kaynak dil "
+"belirleyin."
+
+msgid "No offline model for %1 → %2."
+msgstr "%1 → %2 için çevrimdışı model yok."
+
+#. TRANSLATORS: %1 and %2 are language names, %3 a size such as "21 MB".
+msgid ""
+"%1 → %2 needs a download of about %3.\n"
+"\n"
+"Download now?"
+msgstr ""
+"%1 → %2 için yaklaşık %3 indirme gerekiyor.\n"
+"\n"
+"Şimdi indirilsin mi?"
+
+msgid "Download"
+msgstr "İndir"
+
+msgid ""
+"Free memory is low (%1 free, about %2 needed). KOReader could be closed by "
+"the system.\n"
+"\n"
+"Translate anyway?"
+msgstr ""
+"Boş bellek az (%1 boş, yaklaşık %2 gerekli). KOReader sistem tarafından "
+"kapatılabilir.\n"
+"\n"
+"Yine de çevrilsin mi?"
+
+msgid "Translate"
+msgstr "Çevir"
+
+msgid "Offline translation took too long and was stopped."
+msgstr "Çevrimdışı çeviri çok uzun sürdü ve durduruldu."
+
+msgid ""
+"Offline translation failed:\n"
+"%1"
+msgstr ""
+"Çevrimdışı çeviri başarısız oldu:\n"
+"%1"
+
+msgid "Languages for this book"
+msgstr "Bu kitabın dilleri"
+
+#. TRANSLATORS: Button in the per-book language dialog; %1 is a language name, e.g. "From: English".
+msgid "From: %1"
+msgstr "Kaynak: %1"
+
+#. TRANSLATORS: Title of a language picker, and its first button: use the language from the book's metadata.
+msgid "Translate from"
+msgstr "Şu dilden çevir"
+
+msgid "Book language"
+msgstr "Kitap dili"
+
+msgid "To: %1"
+msgstr "Hedef: %1"
+
+#. TRANSLATORS: "Default" button: use the target language set in the plugin menu.
+msgid "Translate to"
+msgstr "Şu dile çevir"
+
+msgid "Default"
+msgstr "Varsayılan"
+
+msgid "Translate again"
+msgstr "Yeniden çevir"
+
+msgid "No model for %1 in the model list."
+msgstr "Model listesinde %1 için model yok."
+
+msgid "Downloading %1 → %2 (%3)…"
+msgstr "%1 → %2 indiriliyor (%3)…"
+
+msgid "Download cancelled."
+msgstr "İndirme iptal edildi."
+
+msgid ""
+"Download failed:\n"
+"%1"
+msgstr ""
+"İndirme başarısız oldu:\n"
+"%1"
+
+msgid "Model installed."
+msgstr "Model kuruldu."
+
+msgid "Fetching the model list…"
+msgstr "Model listesi alınıyor…"
+
+msgid "Model list updated: %1 language pairs."
+msgstr "Model listesi güncellendi: %1 dil çifti."
+
+msgid ""
+"Could not update the model list:\n"
+"%1"
+msgstr ""
+"Model listesi güncellenemedi:\n"
+"%1"
+
+msgid "Delete the %1 model (%2)?"
+msgstr "%1 modeli (%2) silinsin mi?"
+
+msgid "Delete"
+msgstr "Sil"
+
+#. TRANSLATORS: Tag after a model in the download list: Mozilla has not marked this model as released.
+msgid "preview"
+msgstr "önizleme"
+
+#. TRANSLATORS: Download menu entry grouping models by source language, e.g. "From English".
+msgid "From %1"
+msgstr "%1 dilinden"
+
+msgid "No models installed yet."
+msgstr "Henüz kurulu model yok."
+
+msgid "Offline translation is not supported on Android yet."
+msgstr "Çevrimdışı çeviri Android'de henüz desteklenmiyor."
+
+#. TRANSLATORS: %1 is a list of languages in order of priority, e.g. "Ukrainian, English".
+msgid "Translate to: %1"
+msgstr "Çevrilecek dil: %1"
+
+msgid ""
+"Each translation goes to the first language in this list that has a model "
+"for the book's language."
+msgstr "Her çeviri, bu listede kitabın dili için modeli olan ilk dile yapılır."
+
+msgid "Source language: %1"
+msgstr "Kaynak dil: %1"
+
+#. TRANSLATORS: Lower case; shown as the value in "Source language: %1".
+msgid "book language"
+msgstr "kitap dili"
+
+msgid "Used when the book does not say which language it is in."
+msgstr "Kitap hangi dilde olduğunu belirtmediğinde kullanılır."
+
+msgid "Source language"
+msgstr "Kaynak dil"
+
+msgid "Download models"
+msgstr "Model indir"
+
+msgid "Installed models"
+msgstr "Kurulu modeller"
+
+msgid "Install from a computer"
+msgstr "Bilgisayardan kur"
+
+msgid ""
+"Copy a model folder (for example en-uk) containing model.*.bin, vocab.*.spm "
+"and lex.*.bin into:\n"
+"\n"
+"%1\n"
+"\n"
+"Use tools/fetch-model.py from %2 to download one on a computer."
+msgstr ""
+"model.*.bin, vocab.*.spm ve lex.*.bin dosyalarını içeren bir model klasörünü "
+"(örneğin en-uk) şuraya kopyalayın:\n"
+"\n"
+"%1\n"
+"\n"
+"Bilgisayarda model indirmek için %2 adresindeki tools/fetch-model.py "
+"betiğini kullanın."
+
+msgid "Refresh model list"
+msgstr "Model listesini yenile"
+
+msgid "About"
+msgstr "Hakkında"
+
+msgid ""
+"Offline translation %1\n"
+"\n"
+"Translation runs on this device with Mozilla's Firefox Translations models "
+"and the slimt engine (GPL-2.0).\n"
+"\n"
+"Source code: %2"
+msgstr ""
+"Çevrimdışı çeviri %1\n"
+"\n"
+"Çeviri bu cihazda Mozilla'nın Firefox Translations modelleri ve slimt motoru "
+"(GPL-2.0) ile yapılır.\n"
+"\n"
+"Kaynak kodu: %2"
+
+msgid "The translation engine stopped."
+msgstr "Çeviri motoru durdu."
+
+msgid ""
+"Translating offline…\n"
+"\n"
+"Tap to cancel."
+msgstr ""
+"Çevrimdışı çevriliyor…\n"
+"\n"
+"İptal etmek için dokunun."
+
+msgid "Copy"
+msgstr "Kopyala"
+
+msgid "Translation copied."
+msgstr "Çeviri kopyalandı."
+
+#. TRANSLATORS: Button that opens the same text in KOReader's Google translator, which needs the internet.
+msgid "Google (online)"
+msgstr "Google (çevrimiçi)"
+
+msgid "Close"
+msgstr "Kapat"

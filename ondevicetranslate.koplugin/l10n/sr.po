@@ -1,0 +1,273 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: ondevicetranslate.koplugin\n"
+"Language: sr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Offline translation"
+msgstr "Офлајн превод"
+
+msgid ""
+"Translates selected text on the device, without internet, using Mozilla's "
+"open translation models. Download a language pair once (about 20 MB) from "
+"Tools → Offline translation."
+msgstr ""
+"Преводи изабрани текст на уређају, без интернета, помоћу отворених Mozilla "
+"модела за превођење. Језички пар преузмите једном (око 20 MB) у Алати → "
+"Офлајн превод."
+
+msgid "Translate offline"
+msgstr "Преведи офлајн"
+
+msgid ""
+"This device (%1) is not supported: no engine binary at\n"
+"%2"
+msgstr ""
+"Овај уређај (%1) није подржан: нема извршне датотеке механизма за превођење "
+"на путањи\n"
+"%2"
+
+msgid "Move up"
+msgstr "Помери нагоре"
+
+msgid "Move down"
+msgstr "Помери надоле"
+
+msgid "Remove"
+msgstr "Уклони"
+
+msgid "Add language…"
+msgstr "Додај језик…"
+
+msgid "Languages…"
+msgstr "Језици…"
+
+msgid ""
+"Source and target language are the same.\n"
+"Change them with Languages… or in Tools → Offline translation."
+msgstr ""
+"Изворни и циљни језик су исти.\n"
+"Промените их преко Језици… или у Алати → Офлајн превод."
+
+msgid ""
+"The book's language is unknown.\n"
+"Choose it with Languages… or set a source language in Tools → Offline "
+"translation."
+msgstr ""
+"Језик књиге није познат.\n"
+"Изаберите га преко Језици… или подесите изворни језик у Алати → Офлајн "
+"превод."
+
+msgid "No offline model for %1 → %2."
+msgstr "Нема офлајн модела за %1 → %2."
+
+#. TRANSLATORS: %1 and %2 are language names, %3 a size such as "21 MB".
+msgid ""
+"%1 → %2 needs a download of about %3.\n"
+"\n"
+"Download now?"
+msgstr ""
+"За %1 → %2 потребно је преузети око %3.\n"
+"\n"
+"Преузети сада?"
+
+msgid "Download"
+msgstr "Преузми"
+
+msgid ""
+"Free memory is low (%1 free, about %2 needed). KOReader could be closed by "
+"the system.\n"
+"\n"
+"Translate anyway?"
+msgstr ""
+"Мало је слободне меморије (слободно %1, потребно око %2). Систем би могао да "
+"затвори KOReader.\n"
+"\n"
+"Ипак превести?"
+
+msgid "Translate"
+msgstr "Преведи"
+
+msgid "Offline translation took too long and was stopped."
+msgstr "Офлајн превођење је трајало предуго и заустављено је."
+
+msgid ""
+"Offline translation failed:\n"
+"%1"
+msgstr ""
+"Офлајн превођење није успело:\n"
+"%1"
+
+msgid "Languages for this book"
+msgstr "Језици за ову књигу"
+
+#. TRANSLATORS: Button in the per-book language dialog; %1 is a language name, e.g. "From: English".
+msgid "From: %1"
+msgstr "Са: %1"
+
+#. TRANSLATORS: Title of a language picker, and its first button: use the language from the book's metadata.
+msgid "Translate from"
+msgstr "Преведи са"
+
+msgid "Book language"
+msgstr "Језик књиге"
+
+msgid "To: %1"
+msgstr "На: %1"
+
+#. TRANSLATORS: "Default" button: use the target language set in the plugin menu.
+msgid "Translate to"
+msgstr "Преведи на"
+
+msgid "Default"
+msgstr "Подразумевано"
+
+msgid "Translate again"
+msgstr "Преведи поново"
+
+msgid "No model for %1 in the model list."
+msgstr "На листи модела нема модела за %1."
+
+msgid "Downloading %1 → %2 (%3)…"
+msgstr "Преузимање %1 → %2 (%3)…"
+
+msgid "Download cancelled."
+msgstr "Преузимање је отказано."
+
+msgid ""
+"Download failed:\n"
+"%1"
+msgstr ""
+"Преузимање није успело:\n"
+"%1"
+
+msgid "Model installed."
+msgstr "Модел је инсталиран."
+
+msgid "Fetching the model list…"
+msgstr "Преузимање листе модела…"
+
+msgid "Model list updated: %1 language pairs."
+msgstr "Листа модела је ажурирана. Језичких парова: %1."
+
+msgid ""
+"Could not update the model list:\n"
+"%1"
+msgstr ""
+"Није могуће ажурирати листу модела:\n"
+"%1"
+
+msgid "Delete the %1 model (%2)?"
+msgstr "Обрисати модел %1 (%2)?"
+
+msgid "Delete"
+msgstr "Обриши"
+
+#. TRANSLATORS: Tag after a model in the download list: Mozilla has not marked this model as released.
+msgid "preview"
+msgstr "пробни"
+
+#. TRANSLATORS: Download menu entry grouping models by source language, e.g. "From English".
+msgid "From %1"
+msgstr "Са: %1"
+
+msgid "No models installed yet."
+msgstr "Још нема инсталираних модела."
+
+msgid "Offline translation is not supported on Android yet."
+msgstr "Офлајн превођење још није подржано на систему Android."
+
+#. TRANSLATORS: %1 is a list of languages in order of priority, e.g. "Ukrainian, English".
+msgid "Translate to: %1"
+msgstr "Преведи на: %1"
+
+msgid ""
+"Each translation goes to the first language in this list that has a model "
+"for the book's language."
+msgstr ""
+"Сваки превод иде на први језик са ове листе који има модел за језик књиге."
+
+msgid "Source language: %1"
+msgstr "Изворни језик: %1"
+
+#. TRANSLATORS: Lower case; shown as the value in "Source language: %1".
+msgid "book language"
+msgstr "језик књиге"
+
+msgid "Used when the book does not say which language it is in."
+msgstr "Користи се када у књизи није наведено на ком је језику."
+
+msgid "Source language"
+msgstr "Изворни језик"
+
+msgid "Download models"
+msgstr "Преузми моделе"
+
+msgid "Installed models"
+msgstr "Инсталирани модели"
+
+msgid "Install from a computer"
+msgstr "Инсталирај са рачунара"
+
+msgid ""
+"Copy a model folder (for example en-uk) containing model.*.bin, vocab.*.spm "
+"and lex.*.bin into:\n"
+"\n"
+"%1\n"
+"\n"
+"Use tools/fetch-model.py from %2 to download one on a computer."
+msgstr ""
+"Копирајте директоријум модела (на пример en-uk) са датотекама model.*.bin, "
+"vocab.*.spm и lex.*.bin у:\n"
+"\n"
+"%1\n"
+"\n"
+"За преузимање модела на рачунару користите tools/fetch-model.py са %2."
+
+msgid "Refresh model list"
+msgstr "Освежи листу модела"
+
+msgid "About"
+msgstr "О"
+
+msgid ""
+"Offline translation %1\n"
+"\n"
+"Translation runs on this device with Mozilla's Firefox Translations models "
+"and the slimt engine (GPL-2.0).\n"
+"\n"
+"Source code: %2"
+msgstr ""
+"Офлајн превод %1\n"
+"\n"
+"Превођење се обавља на овом уређају помоћу Mozilla Firefox Translations "
+"модела и механизма slimt (GPL-2.0).\n"
+"\n"
+"Изворни код: %2"
+
+msgid "The translation engine stopped."
+msgstr "Механизам за превођење је престао да ради."
+
+msgid ""
+"Translating offline…\n"
+"\n"
+"Tap to cancel."
+msgstr ""
+"Офлајн превођење…\n"
+"\n"
+"Додирните за отказивање."
+
+msgid "Copy"
+msgstr "Копирај"
+
+msgid "Translation copied."
+msgstr "Превод је копиран."
+
+#. TRANSLATORS: Button that opens the same text in KOReader's Google translator, which needs the internet.
+msgid "Google (online)"
+msgstr "Google (на мрежи)"
+
+msgid "Close"
+msgstr "Затвори"

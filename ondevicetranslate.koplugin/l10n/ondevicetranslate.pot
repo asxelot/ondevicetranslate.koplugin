@@ -1,0 +1,232 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: ondevicetranslate.koplugin\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Offline translation"
+msgstr ""
+
+msgid ""
+"Translates selected text on the device, without internet, using Mozilla's "
+"open translation models. Download a language pair once (about 20 MB) from "
+"Tools → Offline translation."
+msgstr ""
+
+msgid "Translate offline"
+msgstr ""
+
+msgid ""
+"This device (%1) is not supported: no engine binary at\n"
+"%2"
+msgstr ""
+
+msgid "Move up"
+msgstr ""
+
+msgid "Move down"
+msgstr ""
+
+msgid "Remove"
+msgstr ""
+
+msgid "Add language…"
+msgstr ""
+
+msgid "Languages…"
+msgstr ""
+
+msgid ""
+"Source and target language are the same.\n"
+"Change them with Languages… or in Tools → Offline translation."
+msgstr ""
+
+msgid ""
+"The book's language is unknown.\n"
+"Choose it with Languages… or set a source language in Tools → Offline "
+"translation."
+msgstr ""
+
+msgid "No offline model for %1 → %2."
+msgstr ""
+
+#. TRANSLATORS: %1 and %2 are language names, %3 a size such as "21 MB".
+msgid ""
+"%1 → %2 needs a download of about %3.\n"
+"\n"
+"Download now?"
+msgstr ""
+
+msgid "Download"
+msgstr ""
+
+msgid ""
+"Free memory is low (%1 free, about %2 needed). KOReader could be closed by "
+"the system.\n"
+"\n"
+"Translate anyway?"
+msgstr ""
+
+msgid "Translate"
+msgstr ""
+
+msgid "Offline translation took too long and was stopped."
+msgstr ""
+
+msgid ""
+"Offline translation failed:\n"
+"%1"
+msgstr ""
+
+msgid "Languages for this book"
+msgstr ""
+
+#. TRANSLATORS: Button in the per-book language dialog; %1 is a language name, e.g. "From: English".
+msgid "From: %1"
+msgstr ""
+
+#. TRANSLATORS: Title of a language picker, and its first button: use the language from the book's metadata.
+msgid "Translate from"
+msgstr ""
+
+msgid "Book language"
+msgstr ""
+
+msgid "To: %1"
+msgstr ""
+
+#. TRANSLATORS: "Default" button: use the target language set in the plugin menu.
+msgid "Translate to"
+msgstr ""
+
+msgid "Default"
+msgstr ""
+
+msgid "Translate again"
+msgstr ""
+
+msgid "No model for %1 in the model list."
+msgstr ""
+
+msgid "Downloading %1 → %2 (%3)…"
+msgstr ""
+
+msgid "Download cancelled."
+msgstr ""
+
+msgid ""
+"Download failed:\n"
+"%1"
+msgstr ""
+
+msgid "Model installed."
+msgstr ""
+
+msgid "Fetching the model list…"
+msgstr ""
+
+msgid "Model list updated: %1 language pairs."
+msgstr ""
+
+msgid ""
+"Could not update the model list:\n"
+"%1"
+msgstr ""
+
+msgid "Delete the %1 model (%2)?"
+msgstr ""
+
+msgid "Delete"
+msgstr ""
+
+#. TRANSLATORS: Tag after a model in the download list: Mozilla has not marked this model as released.
+msgid "preview"
+msgstr ""
+
+#. TRANSLATORS: Download menu entry grouping models by source language, e.g. "From English".
+msgid "From %1"
+msgstr ""
+
+msgid "No models installed yet."
+msgstr ""
+
+msgid "Offline translation is not supported on Android yet."
+msgstr ""
+
+#. TRANSLATORS: %1 is a list of languages in order of priority, e.g. "Ukrainian, English".
+msgid "Translate to: %1"
+msgstr ""
+
+msgid ""
+"Each translation goes to the first language in this list that has a model "
+"for the book's language."
+msgstr ""
+
+msgid "Source language: %1"
+msgstr ""
+
+#. TRANSLATORS: Lower case; shown as the value in "Source language: %1".
+msgid "book language"
+msgstr ""
+
+msgid "Used when the book does not say which language it is in."
+msgstr ""
+
+msgid "Source language"
+msgstr ""
+
+msgid "Download models"
+msgstr ""
+
+msgid "Installed models"
+msgstr ""
+
+msgid "Install from a computer"
+msgstr ""
+
+msgid ""
+"Copy a model folder (for example en-uk) containing model.*.bin, vocab.*.spm "
+"and lex.*.bin into:\n"
+"\n"
+"%1\n"
+"\n"
+"Use tools/fetch-model.py from %2 to download one on a computer."
+msgstr ""
+
+msgid "Refresh model list"
+msgstr ""
+
+msgid "About"
+msgstr ""
+
+msgid ""
+"Offline translation %1\n"
+"\n"
+"Translation runs on this device with Mozilla's Firefox Translations models "
+"and the slimt engine (GPL-2.0).\n"
+"\n"
+"Source code: %2"
+msgstr ""
+
+msgid "The translation engine stopped."
+msgstr ""
+
+msgid ""
+"Translating offline…\n"
+"\n"
+"Tap to cancel."
+msgstr ""
+
+msgid "Copy"
+msgstr ""
+
+msgid "Translation copied."
+msgstr ""
+
+#. TRANSLATORS: Button that opens the same text in KOReader's Google translator, which needs the internet.
+msgid "Google (online)"
+msgstr ""
+
+msgid "Close"
+msgstr ""

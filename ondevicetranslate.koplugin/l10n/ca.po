@@ -1,0 +1,273 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: ondevicetranslate.koplugin\n"
+"Language: ca\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Offline translation"
+msgstr "Traducció fora de línia"
+
+msgid ""
+"Translates selected text on the device, without internet, using Mozilla's "
+"open translation models. Download a language pair once (about 20 MB) from "
+"Tools → Offline translation."
+msgstr ""
+"Tradueix el text seleccionat al dispositiu, sense internet, amb els models "
+"de traducció oberts de Mozilla. Baixeu un parell d’idiomes una sola vegada "
+"(uns 20 MB) des d’Eines → Traducció fora de línia."
+
+msgid "Translate offline"
+msgstr "Traduir fora de línia"
+
+msgid ""
+"This device (%1) is not supported: no engine binary at\n"
+"%2"
+msgstr ""
+"Aquest dispositiu (%1) no és compatible: no hi ha el binari del motor a\n"
+"%2"
+
+msgid "Move up"
+msgstr "Mou amunt"
+
+msgid "Move down"
+msgstr "Mou avall"
+
+msgid "Remove"
+msgstr "Elimina"
+
+msgid "Add language…"
+msgstr "Afegeix un idioma…"
+
+msgid "Languages…"
+msgstr "Idiomes…"
+
+msgid ""
+"Source and target language are the same.\n"
+"Change them with Languages… or in Tools → Offline translation."
+msgstr ""
+"L’idioma d’origen i el de destinació són el mateix.\n"
+"Canvieu-los amb Idiomes… o a Eines → Traducció fora de línia."
+
+msgid ""
+"The book's language is unknown.\n"
+"Choose it with Languages… or set a source language in Tools → Offline "
+"translation."
+msgstr ""
+"Es desconeix l’idioma del llibre.\n"
+"Trieu-lo amb Idiomes… o definiu un idioma d’origen a Eines → Traducció fora "
+"de línia."
+
+msgid "No offline model for %1 → %2."
+msgstr "No hi ha cap model fora de línia per a %1 → %2."
+
+#. TRANSLATORS: %1 and %2 are language names, %3 a size such as "21 MB".
+msgid ""
+"%1 → %2 needs a download of about %3.\n"
+"\n"
+"Download now?"
+msgstr ""
+"%1 → %2 necessita una baixada d'uns %3.\n"
+"\n"
+"Voleu baixar-ho ara?"
+
+msgid "Download"
+msgstr "Baixa"
+
+msgid ""
+"Free memory is low (%1 free, about %2 needed). KOReader could be closed by "
+"the system.\n"
+"\n"
+"Translate anyway?"
+msgstr ""
+"Queda poca memòria lliure (%1 lliures, se’n necessiten uns %2). El sistema "
+"podria tancar el KOReader.\n"
+"\n"
+"Voleu traduir igualment?"
+
+msgid "Translate"
+msgstr "Traduir"
+
+msgid "Offline translation took too long and was stopped."
+msgstr "La traducció fora de línia ha trigat massa i s’ha aturat."
+
+msgid ""
+"Offline translation failed:\n"
+"%1"
+msgstr ""
+"Ha fallat la traducció fora de línia:\n"
+"%1"
+
+msgid "Languages for this book"
+msgstr "Idiomes d’aquest llibre"
+
+#. TRANSLATORS: Button in the per-book language dialog; %1 is a language name, e.g. "From: English".
+msgid "From: %1"
+msgstr "De: %1"
+
+#. TRANSLATORS: Title of a language picker, and its first button: use the language from the book's metadata.
+msgid "Translate from"
+msgstr "Traduir des de"
+
+msgid "Book language"
+msgstr "Idioma del llibre"
+
+msgid "To: %1"
+msgstr "A: %1"
+
+#. TRANSLATORS: "Default" button: use the target language set in the plugin menu.
+msgid "Translate to"
+msgstr "Traduir a"
+
+msgid "Default"
+msgstr "Per defecte"
+
+msgid "Translate again"
+msgstr "Traduir de nou"
+
+msgid "No model for %1 in the model list."
+msgstr "No hi ha cap model per a %1 a la llista de models."
+
+msgid "Downloading %1 → %2 (%3)…"
+msgstr "S’està baixant %1 → %2 (%3)…"
+
+msgid "Download cancelled."
+msgstr "S’ha cancel·lat la baixada."
+
+msgid ""
+"Download failed:\n"
+"%1"
+msgstr ""
+"Ha fallat la baixada:\n"
+"%1"
+
+msgid "Model installed."
+msgstr "S’ha instal·lat el model."
+
+msgid "Fetching the model list…"
+msgstr "S’està obtenint la llista de models…"
+
+msgid "Model list updated: %1 language pairs."
+msgstr "S’ha actualitzat la llista de models: %1 parells d’idiomes."
+
+msgid ""
+"Could not update the model list:\n"
+"%1"
+msgstr ""
+"No s’ha pogut actualitzar la llista de models:\n"
+"%1"
+
+msgid "Delete the %1 model (%2)?"
+msgstr "Voleu suprimir el model %1 (%2)?"
+
+msgid "Delete"
+msgstr "Suprimeix"
+
+#. TRANSLATORS: Tag after a model in the download list: Mozilla has not marked this model as released.
+msgid "preview"
+msgstr "preliminar"
+
+#. TRANSLATORS: Download menu entry grouping models by source language, e.g. "From English".
+msgid "From %1"
+msgstr "Origen: %1"
+
+msgid "No models installed yet."
+msgstr "Encara no hi ha cap model instal·lat."
+
+msgid "Offline translation is not supported on Android yet."
+msgstr "La traducció fora de línia encara no és compatible amb Android."
+
+#. TRANSLATORS: %1 is a list of languages in order of priority, e.g. "Ukrainian, English".
+msgid "Translate to: %1"
+msgstr "Traduir al: %1"
+
+msgid ""
+"Each translation goes to the first language in this list that has a model "
+"for the book's language."
+msgstr ""
+"Cada traducció es fa al primer idioma d’aquesta llista que té un model per a "
+"l’idioma del llibre."
+
+msgid "Source language: %1"
+msgstr "Idioma d’origen: %1"
+
+#. TRANSLATORS: Lower case; shown as the value in "Source language: %1".
+msgid "book language"
+msgstr "idioma del llibre"
+
+msgid "Used when the book does not say which language it is in."
+msgstr "S’utilitza quan el llibre no indica en quin idioma està escrit."
+
+msgid "Source language"
+msgstr "Idioma d’origen"
+
+msgid "Download models"
+msgstr "Baixa models"
+
+msgid "Installed models"
+msgstr "Models instal·lats"
+
+msgid "Install from a computer"
+msgstr "Instal·la des d’un ordinador"
+
+msgid ""
+"Copy a model folder (for example en-uk) containing model.*.bin, vocab.*.spm "
+"and lex.*.bin into:\n"
+"\n"
+"%1\n"
+"\n"
+"Use tools/fetch-model.py from %2 to download one on a computer."
+msgstr ""
+"Copieu una carpeta de model (per exemple en-uk) que contingui model.*.bin, "
+"vocab.*.spm i lex.*.bin a:\n"
+"\n"
+"%1\n"
+"\n"
+"Utilitzeu tools/fetch-model.py de %2 per baixar-ne un en un ordinador."
+
+msgid "Refresh model list"
+msgstr "Actualitza la llista de models"
+
+msgid "About"
+msgstr "Quant a"
+
+msgid ""
+"Offline translation %1\n"
+"\n"
+"Translation runs on this device with Mozilla's Firefox Translations models "
+"and the slimt engine (GPL-2.0).\n"
+"\n"
+"Source code: %2"
+msgstr ""
+"Traducció fora de línia %1\n"
+"\n"
+"La traducció s’executa en aquest dispositiu amb els models de Firefox "
+"Translations de Mozilla i el motor slimt (GPL-2.0).\n"
+"\n"
+"Codi font: %2"
+
+msgid "The translation engine stopped."
+msgstr "El motor de traducció s’ha aturat."
+
+msgid ""
+"Translating offline…\n"
+"\n"
+"Tap to cancel."
+msgstr ""
+"S’està traduint fora de línia…\n"
+"\n"
+"Toqueu per cancel·lar."
+
+msgid "Copy"
+msgstr "Copia"
+
+msgid "Translation copied."
+msgstr "S’ha copiat la traducció."
+
+#. TRANSLATORS: Button that opens the same text in KOReader's Google translator, which needs the internet.
+msgid "Google (online)"
+msgstr "Google (en línia)"
+
+msgid "Close"
+msgstr "Tanca"

@@ -1,0 +1,33 @@
+diff --git a/slimt/simd/neon.h b/slimt/simd/neon.h
+index 9f902cd..201b29d 100644
+--- a/slimt/simd/neon.h
++++ b/slimt/simd/neon.h
+@@ -1,4 +1,5 @@
+ #include <arm_neon.h>
++#include "slimt/simd/neon_compat.h"
+ 
+ #include <cstddef>
+ 
+diff --git a/slimt/simd/neon_compat.h b/slimt/simd/neon_compat.h
+new file mode 100644
+index 0000000..57d7f8a
+--- /dev/null
++++ b/slimt/simd/neon_compat.h
+@@ -0,0 +1,17 @@
++#pragma once
++// AArch32 (armv7 + NEON) fallbacks for AArch64-only intrinsics.
++#include <arm_neon.h>
++#if !defined(__aarch64__)
++static inline float32x4_t vdivq_f32(float32x4_t a, float32x4_t b) {
++  // Exact IEEE division per lane (armv7 NEON has no vector divide).
++  float x[4], y[4];
++  vst1q_f32(x, a);
++  vst1q_f32(y, b);
++  for (int i = 0; i < 4; ++i) x[i] /= y[i];
++  return vld1q_f32(x);
++}
++static inline float vaddvq_f32(float32x4_t v) {
++  float32x2_t s = vadd_f32(vget_low_f32(v), vget_high_f32(v));
++  return vget_lane_f32(vpadd_f32(s, s), 0);
++}
++#endif
