@@ -18,6 +18,7 @@ local logger = require("logger")
 local _ = require("ondevicetranslate_gettext")
 local T = require("ffi/util").template
 
+local Case = require("ondevicetranslate_case")
 local Catalog = require("ondevicetranslate_catalog")
 local Collate = require("ondevicetranslate_collate")
 local Download = require("ondevicetranslate_download")
@@ -29,7 +30,7 @@ local Picker = require("ondevicetranslate_picker")
 local Popup = require("ondevicetranslate_popup")
 local Targets = require("ondevicetranslate_targets")
 
-local VERSION = "0.1.1"
+local VERSION = "0.1.2"
 local SOURCE_URL = "https://github.com/asxelot/ondevicetranslate.koplugin"
 local SETTINGS_KEY = "ondevicetranslate"
 local MiB = 1024 * 1024
@@ -442,7 +443,7 @@ function OnDeviceTranslate:runTranslation(spec, text, src, tgt, anchor)
     local progress = Popup.progress(function()
         if handle then handle:cancel() end
     end)
-    handle = engine:translate(spec, text, function(ok, result)
+    handle = engine:translate(spec, Case.forModel(text), function(ok, result)
         Popup.closeProgress(progress)
         if ok then
             Popup.result{
