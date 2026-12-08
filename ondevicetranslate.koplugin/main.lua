@@ -30,7 +30,7 @@ local Picker = require("ondevicetranslate_picker")
 local Popup = require("ondevicetranslate_popup")
 local Targets = require("ondevicetranslate_targets")
 
-local VERSION = "0.1.2"
+local VERSION = "0.1.3"
 local SOURCE_URL = "https://github.com/asxelot/ondevicetranslate.koplugin"
 local SETTINGS_KEY = "ondevicetranslate"
 local MiB = 1024 * 1024
@@ -131,8 +131,8 @@ end
 
 function OnDeviceTranslate:getCatalog()
     if not self.catalog then
-        self.catalog = Catalog.load(self.catalog_cache, self.path .. "/catalog-snapshot.json")
-            or { pairs = {} }
+        self.catalog = Catalog.load(self.catalog_cache, self.path .. "/catalog-snapshot.json",
+            { larger = self.settings.larger_models }) or { pairs = {} }
     end
     return self.catalog
 end
@@ -594,6 +594,60 @@ function OnDeviceTranslate:confirmDelete(m, touchmenu_instance, rebuild)
     })
 end
 
+--[[--
+Switches between the small and the larger models. Turning larger models on asks
+first, since they are slower and need more memory; either way, installed models
+of the other size are then offered for download again.
+--]]
+function OnDeviceTranslate:setLargerModels(on, touchmenu_instance)
+    local function apply()
+        self.settings.larger_models = on or nil
+        self:saveSettings()
+        self.catalog = nil
+        self:stopEngine()
+        if touchmenu_instance then touchmenu_instance:updateItems() end
+        self:offerRedownload()
+    end
+    if not on then
+        apply()
+        return
+    end
+    UIManager:show(ConfirmBox:new{
+        text = _("Larger models translate better, but they are slower: each sentence takes about twice as long. They also need about twice the memory and download size; on a device with little free memory the system could close KOReader.\n\nOnly some language pairs have a larger model; the others have just one size.\n\nUse larger models?"),
+        ok_callback = apply,
+    })
+end
+
+--- Offers to download again the installed models that are not the size now chosen.
+function OnDeviceTranslate:offerRedownload()
+    local catalog = self:getCatalog()
+    local installed = Models.scan(self.models_dir)
+    local list = Catalog.toRedownload(catalog, installed)
+    if #list == 0 then return end
+    local names, bytes, replacing = {}, 0, {}
+    for _i, pair in ipairs(list) do
+        local e = catalog.pairs[pair]
+        table.insert(names, T("%1 → %2", langName(e.src), langName(e.tgt)))
+        bytes = bytes + e.size
+        table.insert(replacing, { size = e.size, old_bytes = installed[pair].bytes })
+    end
+    local need = Download.spaceToReplace(replacing)
+    local free = Download.freeBytes(self.models_dir)
+    if free and free < need then
+        -- TRANSLATORS: %1 is a list of language pairs, one per line; %2 and %3 sizes such as "80 MB".
+        Popup.error(T(_("Models you already have keep their old size until they are downloaded again:\n\n%1\n\nThere is not enough free space to download them again now (about %2 needed, %3 free). Free some space, then download them again from Download models."),
+            table.concat(names, "\n"), mb(need), mb(free)))
+        return
+    end
+    UIManager:show(ConfirmBox:new{
+        -- TRANSLATORS: %1 is a list of language pairs, one per line; %2 a size such as "80 MB".
+        text = T(_("Models you already have keep their old size until they are downloaded again:\n\n%1\n\nDownload them again now (about %2)?"),
+            table.concat(names, "\n"), downloadMb(bytes)),
+        ok_text = _("Download"),
+        ok_callback = function() self:downloadPairs(list) end,
+    })
+end
+
 -- Menu -----------------------------------------------------------------------
 
 function OnDeviceTranslate:downloadMenu()
@@ -707,6 +761,14 @@ function OnDeviceTranslate:addToMainMenu(menu_items)
             {
                 text = _("Installed models"),
                 sub_item_table_func = function() return self:installedMenu() end,
+            },
+            {
+                text = _("Larger models (better, slower)"),
+                checked_func = function() return self.settings.larger_models == true end,
+                keep_menu_open = true,
+                callback = function(touchmenu_instance)
+                    self:setLargerModels(not self.settings.larger_models, touchmenu_instance)
+                end,
             },
             {
                 text = _("Install from a computer"),

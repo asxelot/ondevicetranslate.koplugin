@@ -37,6 +37,9 @@ local function getZlib()
 end
 
 local Z_OK, Z_STREAM_END, CHUNK = 0, 1, 65536
+-- Room one download takes while it is fetched and unpacked, and what stays
+-- installed afterwards, as multiples of the model's size.
+local DOWNLOAD_ROOM, INSTALLED_SIZE = 2.5, 1.25
 
 --- Inflates gzip `src_path` into `dst_path`. Returns true or nil, err.
 function Download.gunzip(src_path, dst_path)
@@ -132,6 +135,20 @@ function Download.freeBytes(dir)
     return avail or free
 end
 
+--[[--
+Free space needed to download again, one after another, models that are already
+installed: `list` of {size = new model size, old_bytes = what the old copy takes}.
+Each old copy stays until its replacement is in place.
+--]]
+function Download.spaceToReplace(list)
+    local peak, grown = 0, 0
+    for _i, m in ipairs(list) do
+        peak = math.max(peak, grown + m.size * DOWNLOAD_ROOM)
+        grown = grown + m.size * INSTALLED_SIZE - (m.old_bytes or 0)
+    end
+    return math.max(peak, grown)
+end
+
 local function basename(url)
     return url:match("([^/]+)%.gz$") or url:match("[^/]+$")
 end
@@ -152,7 +169,7 @@ function Download.install(entry, models_dir, opts)
         local ok, err = lfs.mkdir(models_dir)
         if not ok then return nil, "cannot create " .. models_dir .. ": " .. tostring(err) end
     end
-    local needed = math.ceil((entry.size or 0) * 2.5)
+    local needed = math.ceil((entry.size or 0) * DOWNLOAD_ROOM)
     local free = free_bytes(models_dir)
     -- Unknown free space must not block the download: the write fails cleanly if it's short.
     if free and free < needed then

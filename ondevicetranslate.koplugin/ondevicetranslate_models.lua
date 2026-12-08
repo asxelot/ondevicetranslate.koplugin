@@ -17,7 +17,7 @@ local function scanPair(dir, pair)
     for name in lfs.dir(dir) do
         local attr = lfs.attributes(dir .. "/" .. name)
         if attr and attr.mode == "file" then
-            if name:match("^model.*%.bin$") then found.model = name
+            if name:match("^model.*%.bin$") then found.model, found.model_bytes = name, attr.size
             elseif name:match("^vocab.*%.spm$") then found.vocab = name
             elseif name:match("^lex.*%.bin$") then found.shortlist = name
             end
@@ -29,7 +29,7 @@ local function scanPair(dir, pair)
     end
 end
 
---- Returns `{ ["en-uk"] = {pair, dir, model, vocab, shortlist, bytes} }`.
+--- Returns `{ ["en-uk"] = {pair, dir, model, vocab, shortlist, bytes, model_bytes} }`.
 function Models.scan(models_dir)
     local result = {}
     if lfs.attributes(models_dir, "mode") ~= "directory" then

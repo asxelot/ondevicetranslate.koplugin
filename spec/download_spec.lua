@@ -139,6 +139,24 @@ describe("Download", function()
         end)
     end)
 
+    describe("spaceToReplace", function()
+        local MB = 1000000
+        it("needs room for the first download while the old model is still there", function()
+            -- 2.5 x the model while it downloads and unpacks, as Download.install asks for
+            assert.are.equal(50 * MB, Download.spaceToReplace({ { size = 20 * MB, old_bytes = 30 * MB } }))
+        end)
+        it("adds up what each larger model keeps after replacing the old one", function()
+            -- after the first: 30 MB x 1.25 replaces 20 MB, 17.5 MB more; the second then needs 75 MB on top
+            assert.are.equal(92.5 * MB, Download.spaceToReplace({
+                { size = 30 * MB, old_bytes = 20 * MB },
+                { size = 30 * MB, old_bytes = 20 * MB },
+            }))
+        end)
+        it("is nothing for an empty list", function()
+            assert.are.equal(0, Download.spaceToReplace({}))
+        end)
+    end)
+
     describe("freeBytes", function()
         local saved
         before_each(function() saved = package.loaded["ffi/util"] end)

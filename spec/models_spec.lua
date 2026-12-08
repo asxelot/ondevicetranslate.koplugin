@@ -27,12 +27,12 @@ describe("Models", function()
     end)
     after_each(function() os.execute("rm -rf '" .. root .. "'") end)
 
-    it("finds a complete pair with basenames and total size", function()
+    it("finds a complete pair with basenames, total size and model size", function()
         mkpair("en-uk", complete)
         local m = Models.scan(root)["en-uk"]
         assert.are.same({
             pair = "en-uk", dir = root .. "/en-uk", model = "model.enuk.intgemm.alphas.bin",
-            vocab = "vocab.enuk.spm", shortlist = "lex.50.50.enuk.s2t.bin", bytes = 60,
+            vocab = "vocab.enuk.spm", shortlist = "lex.50.50.enuk.s2t.bin", bytes = 60, model_bytes = 10,
         }, m)
     end)
     it("skips .partial directories", function()
